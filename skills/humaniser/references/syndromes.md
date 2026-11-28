@@ -125,3 +125,21 @@ Correction:
 > fewer bytes travel to memory than counted, so yolo11n does more than the counted 37.3 operations per byte
 
 If the text uses a symbol, as *I* here, that the reader cannot resolve where it stands, the reader cannot tell what it is. Write out what the symbol stands for.
+
+## Meta comment
+
+Example:
+
+> Belongs to lesson 12, "Hardware/software co-design: what the device demands". Prompted by the student's request: "I want you […] to prepare a quick run down of the risc-v architecture and vector extension: https://github.com/simplex-micro/riscv-vector-primer/blob/main/chapter-01.md".
+
+> Lesson 12's `vpdpbusd` loop steps by the constant `addq $32, %rdx`: on a 512-bit CPU it still moves 32 bytes per pass (my reading).
+
+Correction:
+
+> # Supplement 12-1: RISC-V and its vector extension
+>
+> ## 1. The problem: the width is in the binary
+
+> Lesson 12's `vpdpbusd` loop steps by the constant `addq $32, %rdx`: on a 512-bit CPU it still moves 32 bytes per pass.
+
+If a passage comments on the task, such as what prompted the text, or on the writer's part in a claim, such as *(my reading)*, it is a meta comment. Drop it and state the content directly.
