@@ -75,8 +75,8 @@ Write the note once, when you deliver the lesson, and never change it afterwards
 A supplement is a file of its own that belongs to a delivered lesson. It holds an answer that needs more depth than a short answer in the chat, a re-explanation of ideas the student missed, or a correction to the lesson. If you find that something you taught was wrong, tell the student and write the correction, with its reference, as a supplement. A quick question gets its answer in the chat and needs no supplement.
 
 - Name the file `lessons/<n>-<m>-<slug>.md`: `<n>` is the lesson's number, `<m>` counts that lesson's supplements from 1, and the slug names the supplement's own topic, as in `04-1-traits-and-closures.md`.
-- Open it with `# Supplement <n>-<m>: <title>`, the lesson it belongs to and what prompted it: the student's question verbatim, or the idea they missed.
-- Write it like a lesson, as [teaching.md](teaching.md) describes, and log it in `progress.md`.
+- Open it with `# Supplement <n>-<m>: <title>`, then its content, without a meta comment such as the lesson it belongs to or what prompted it.
+- Write it like a lesson, as [teaching.md](teaching.md) describes, and log it in `progress.md` with the lesson it belongs to and what prompted it: the student's question verbatim, or the idea they missed.
 
 ## Writing
 

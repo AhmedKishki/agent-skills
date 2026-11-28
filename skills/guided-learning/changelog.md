@@ -7,6 +7,10 @@ description: Records the enduring user-visible history of the guided-learning sk
 
 This is the single enduring changelog for `guided-learning`. Current behaviour is governed by `SKILL.md`; historical entries describe the behaviour of their version.
 
+## 1.8.1 — 2026-11-28
+
+- A supplement opens with its title and then its content. The lesson it belongs to and what prompted it go in its log entry in `progress.md`.
+
 ## 1.8.0 — 2026-11-24
 
 - Each concept is explained in a fixed order: the problem it solves, stated before any detail of how it works, then how it solves it, its own problems, the other solutions, how to apply it and the intuition. An answer to a narrow question gives the point first, then only the parts the question needs.
