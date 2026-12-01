@@ -7,6 +7,15 @@ description: Records the enduring user-visible history of the guided-learning sk
 
 This is the single enduring changelog for `guided-learning`. Current behaviour is governed by `SKILL.md`; historical entries describe the behaviour of their version.
 
+## 2.0.0 — 2026-12-01
+
+- A subject is learned through courses. A course follows one theme within the subject and has at most five lessons with their exercises; it doesn't try to cover the subject. A later course develops a theme further or takes up another aspect, and several courses in one subject can be open at once.
+- Planning happens one course at a time: subject intake records the goal, resources and limits once, each course starts by agreeing its theme from two or three proposals, and the diagnosis covers only that theme, reusing the levels earlier courses recorded.
+- The syllabus defines the course in outline: each lesson's general content. A lesson's details are settled just before it is taught, from the student's feedback and the checks so far.
+- After each passed check the teacher asks for the student's feedback on the lesson and the direction, logs it, and applies it to the next lesson or revises the syllabus. Topics beyond the course's theme go to the subject's directions.
+- When a course is complete, the teacher proposes two or three follow-up courses and records them as directions.
+- New folder layout: `<subject>/subject.md` plus one `<nn>-<course-slug>/` folder per course, each with its own `progress.md`, `lessons/` and `exercises/`. A subject folder in the earlier single-course layout is resumed where it is; before a second course starts there, the teacher asks whether to move the first course into a folder of its own.
+
 ## 1.9.0 — 2026-12-01
 
 - Each lesson and supplement rests on one primary source and one or two secondary sources; the secondary is no longer optional. A source is a book, a PDF, a paper, a website, code documentation or the like.

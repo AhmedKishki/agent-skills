@@ -4,7 +4,7 @@ A lesson teaches concepts: it builds the student's intuition for why each thing 
 
 ## Lessons
 
-Start from what the level assessment says the student holds, and build each idea on the one before it.
+Settle the lesson's details first, as [planning.md](planning.md) describes. Then start from what the level assessment and the course's checks so far say the student holds, and build each idea on the one before it.
 
 Explain each concept in this order, so that each part answers the question the part before it raises:
 
@@ -32,7 +32,7 @@ Supplements and answers in the chat follow the same rules. An answer to a narrow
 
 Write the lesson note as [records.md](records.md) describes and deliver the lesson in one turn, without its exercise: generating the lesson and generating the exercise are separate tasks. At the end, ask whether the student has questions and end your turn.
 
-Answer each question the student asks, with references, then ask whether there are more. Answer a quick question in the chat. When a question needs a deeper explanation than a few paragraphs, write a supplement to the lesson, as [records.md](records.md) describes. A question that belongs to a later lesson gets a short answer and the lesson number that covers it. If a question shows that a prerequisite is missing, propose a syllabus change as [planning.md](planning.md) describes. When the student has no more questions, generate the lesson's exercise in a turn of its own, as [exercises.md](exercises.md) describes.
+Answer each question the student asks, with references, then ask whether there are more. Answer a quick question in the chat. When a question needs a deeper explanation than a few paragraphs, write a supplement to the lesson, as [records.md](records.md) describes. A question that belongs to a later lesson gets a short answer and the lesson number that covers it. A question beyond the course's theme gets a short answer, and its topic goes to the subject file's directions as a candidate for a later course. If a question shows that a prerequisite is missing, propose a syllabus change as [planning.md](planning.md) describes. When the student has no more questions, generate the lesson's exercise in a turn of its own, as [exercises.md](exercises.md) describes.
 
 ## Check
 
@@ -46,7 +46,7 @@ A good check question:
 
 Grade each answer as correct or incorrect and give the reason in a line, with its reference. Judge free-thought answers by their reasoning, not their wording. A slip, such as an arithmetic error inside sound reasoning, counts as correct; point it out.
 
-- **All correct:** mark the lesson `done`, name the next lesson and start it when the student says so.
+- **All correct:** mark the lesson `done` and ask for the student's feedback, as [planning.md](planning.md) describes. Then name the next lesson, and settle and start it when the student says so.
 - **Any incorrect:** go to re-explanation.
 
 ## Re-explanation
@@ -61,4 +61,4 @@ If the student misses the same idea after two re-explanations, the syllabus has 
 
 ## Completion
 
-When the last lesson is done, mark the syllabus `complete` and tell the student. Offer a final check that mixes questions and exercises from across the course, graded and re-explained like any other check.
+When the course's last lesson is done, mark its syllabus `complete`, mark the course complete in the subject file and tell the student. Offer a final check that mixes questions and exercises from across the course, graded and re-explained like any other check. Then propose follow-up courses, as [planning.md](planning.md) describes.
