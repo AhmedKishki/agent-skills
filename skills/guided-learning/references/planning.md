@@ -32,7 +32,7 @@ After the last round, present three things:
 
 1. **Results.** Each diagnostic question with the student's answer, the correct answer, one line on why and the reference for it. A table works well.
 2. **Level.** For each strand: solid, shaky or missing, with the answers that show it. List any misconceptions separately.
-3. **Syllabus.** A numbered list of lessons. Give each one a title, the concepts it teaches, the exercise that puts them to use, the gap or part of the goal it serves, and its primary source with sections, plus at most two secondary sources, as [sources.md](sources.md) describes.
+3. **Syllabus.** A numbered list of lessons. Give each one a title, the concepts it teaches, the exercise that puts them to use, the gap or part of the goal it serves, and its primary source with sections, plus one or two secondary sources, as [sources.md](sources.md) describes.
 
 Build the syllabus from the level:
 

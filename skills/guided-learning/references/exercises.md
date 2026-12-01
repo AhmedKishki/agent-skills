@@ -1,13 +1,21 @@
 # Exercises
 
-Every lesson has an exercise, set once the student has no more questions on the lesson. The lesson explained why its concepts work; the exercise has the student use them and explains the practical side: the procedure, syntax, tools or method that using each concept takes. Its form follows the subject: code to write, a problem to solve, a derivation, an experiment the student predicts and then runs, a passage to analyse.
+Every lesson has an exercise. Generating it is a task separate from generating the lesson: do it in a turn of its own, once the student has no more questions on the lesson, never in the turn that delivers the lesson. Its aim is a deeper understanding of the lesson's material, so it stays on the lesson's topic. The lesson explained why its concepts work; the exercise has the student use them and explains the practical side: the procedure, syntax, tools or method that using each concept takes. Its form follows the subject: code to write, a problem to solve, a derivation, an experiment the student predicts and then runs, a passage to analyse.
+
+## Finding the exercise in the sources
+
+Search the sources for the exercise afresh, rather than deriving it from the lesson note:
+
+1. **The sources' own exercises.** Use an exercise or problem that the lesson's primary or secondary source sets on its concepts, adapted to the steps below, and cite it.
+2. **The sources' examples.** If neither sets one, build the exercise from the sources' examples and explanations, and cite the source of each step.
+3. **Another source.** If the lesson's sources give neither, look further as [sources.md](sources.md) describes.
 
 ## Writing the exercise
 
 - **Build each step on the lesson.** A step puts one of the lesson's concepts to use and names that concept, so the student meets in practice what the lesson explained. Together the steps cover the lesson's key ideas.
 - **Guide the student through ordered steps**, each small enough to finish and check before the next one starts.
-- **Explain the practical side inside the step that needs it**: how the thing is written, called, run or carried out, in a few lines, with an example of a few lines where the form is new to the student. Cite it as [sources.md](sources.md) describes.
-- **Set a realistic task**, one a practitioner would meet, in the student's field when you know it, sized to finish in one sitting: a ring buffer for a UART driver, a parser for a configuration file. A task the student recognises from their own work shows them where the concept applies.
+- **Explain the practical side inside the step that needs it**: how the thing is written, called, run or carried out, in a few lines, with an example of a few lines from a source where the form is new to the student. Cite it as [sources.md](sources.md) describes.
+- **Set a realistic task from the sources**, one a practitioner would meet, in the student's field when a source offers one, sized to finish in one sitting. A task the student recognises from their own work shows them where the concept applies.
 - **Specify each step completely**: what to produce, with concrete inputs and outputs, and how the student can tell it is right. For code, give acceptance tests and the command that runs them.
 - **Make the steps need the lesson's concepts**, so that work which avoids them can't pass. Needing skills from earlier lessons as well keeps those in practice.
 

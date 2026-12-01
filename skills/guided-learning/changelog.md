@@ -7,6 +7,12 @@ description: Records the enduring user-visible history of the guided-learning sk
 
 This is the single enduring changelog for `guided-learning`. Current behaviour is governed by `SKILL.md`; historical entries describe the behaviour of their version.
 
+## 1.9.0 — 2026-12-01
+
+- Each lesson and supplement rests on one primary source and one or two secondary sources; the secondary is no longer optional. A source is a book, a PDF, a paper, a website, code documentation or the like.
+- Every explanation, example, analogy, diagram and exercise comes from the sources. The teacher no longer adds its own explanation or makes up examples; when no source covers a point, it tells the student and asks before teaching it as `[unsourced]`.
+- Generating a lesson and generating its exercise are separate tasks: the lesson is delivered without its exercise, and the exercise is generated in a later turn of its own. It is taken from the sources' own exercises first, otherwise built from their examples, and aims at a deeper understanding of the lesson's material.
+
 ## 1.8.1 — 2026-11-28
 
 - A supplement opens with its title and then its content. The lesson it belongs to and what prompted it go in its log entry in `progress.md`.
