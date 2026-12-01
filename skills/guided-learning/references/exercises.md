@@ -17,6 +17,7 @@ Search the sources for the exercise afresh, rather than deriving it from the les
 - **Explain the practical side inside the step that needs it**: how the thing is written, called, run or carried out, in a few lines, with an example of a few lines from a source where the form is new to the student. Cite it as [sources.md](sources.md) describes.
 - **Set a realistic task from the sources**, one a practitioner would meet, in the student's field when a source offers one, sized to finish in one sitting. A task the student recognises from their own work shows them where the concept applies.
 - **Specify each step completely**: what to produce, with concrete inputs and outputs, and how the student can tell it is right. For code, give acceptance tests and the command that runs them.
+- **Make the exercise self-sufficient.** Its README gives all the context needed to understand it: restate the concepts, terms and setup each step uses, instead of pointing back to the lesson or the source.
 - **Make the steps need the lesson's concepts**, so that work which avoids them can't pass. Needing skills from earlier lessons as well keeps those in practice.
 
 Write the exercise to `exercises/<n>-<lesson-slug>/README.md`, as [records.md](records.md) describes, and put its starter files and tests beside it. The starter files hold everything the exercise is not about, such as build files, test harnesses and signatures with stubs, so the student writes only what the steps ask for.

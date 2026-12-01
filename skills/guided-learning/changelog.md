@@ -12,6 +12,7 @@ This is the single enduring changelog for `guided-learning`. Current behaviour i
 - Each lesson and supplement rests on one primary source and one or two secondary sources; the secondary is no longer optional. A source is a book, a PDF, a paper, a website, code documentation or the like.
 - Every explanation, example, analogy, diagram and exercise comes from the sources. The teacher no longer adds its own explanation or makes up examples; when no source covers a point, it tells the student and asks before teaching it as `[unsourced]`.
 - Generating a lesson and generating its exercise are separate tasks: the lesson is delivered without its exercise, and the exercise is generated in a later turn of its own. It is taken from the sources' own exercises first, otherwise built from their examples, and aims at a deeper understanding of the lesson's material.
+- An exercise is self-sufficient: its README restates the concepts, terms and setup each step uses, instead of pointing back to the lesson or the source.
 
 ## 1.8.1 — 2026-11-28
 
