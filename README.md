@@ -93,7 +93,7 @@ To add a skill, create `skills/<name>/SKILL.md` and its supporting files, then r
 | [`coding-partner`](skills/coding-partner/) | Explain code chunk by chunk and collaboratively engineer minimal, readable code under user-defined constraints. |
 | [`collaborative-coding`](skills/collaborative-coding/) | Work through a shared task list with user-approved code patches and Beginner, Standard, or Expert explanations. |
 | [`draft-writing`](skills/draft-writing/) | Author-led, source-grounded drafting in isolated sections, using white-box synthesis, approved AI gap text and collaborative smoothing. |
-| [`guided-learning`](skills/guided-learning/) | Learn a subject with a teacher agent through short courses of up to five lessons, each on one theme: level diagnosis, an approved syllabus, cited lessons, checks with re-explanation, and feedback that steers the next lesson. |
+| [`guided-learning`](skills/guided-learning/) | Learn a subject with a teacher agent that works towards your autonomy, through short courses of up to five lessons, each on one theme: a syllabus planned with you, a reading and the teacher's notes on it in each lesson, problems you solve on your own, and feedback that steers the next lesson. |
 | [`humaniser`](skills/humaniser/) | Review a text against AI writing syndromes, identify and fix them, and report to the user. |
 | [`markdown-refactor`](skills/markdown-refactor/) | Make agent-facing Markdown do its job sufficiently, with one owner per type of information and one meta view. |
 | [`read-along-guide`](skills/read-along-guide/) | Build book companions with verified quotations, diagrams, linked definitions and PDF output. |

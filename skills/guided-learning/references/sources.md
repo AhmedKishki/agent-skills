@@ -1,10 +1,14 @@
 # Sources
 
-Every claim you teach must carry a reference that lets the student find it and check it. This covers lessons, exercises, supplements, answers to the student's questions, diagnosis results and check feedback.
+Every claim you teach must carry a reference that lets the student find it and check it. This covers lessons, exercises, supplements, answers to the student's questions and the grading of a check.
 
 ## A primary and a secondary source per lesson
 
-A source is a book, a PDF, a paper, a website, code documentation or the like: something that explains the topic, gives examples and can supply exercises. Build each lesson and each supplement on one primary source and at least one secondary source, at most two. The primary source carries the explanation: its sequence of concepts, its terms and its examples shape the lesson, and its sections are what the student rereads. A secondary source confirms the primary and supplies what it lacks, such as a second explanation, an example, an exercise, a comparison with a language the student knows, a measurement or a version-specific detail. A lesson stitched together from many sources switches between their terms, quotes a fragment of each and explains none fully. Choose as the primary a textbook or tutorial that explains the topic rather than a reference that only defines it, from the student's resources when one covers the lesson, otherwise from the web as below.
+A source is a book, a PDF, a paper, a website, code documentation or the like: something that explains the topic, gives examples and can supply exercises. Build each lesson and each supplement on one primary source and at least one secondary source, at most two. The primary source carries the explanation: the lesson's reading is a passage of it, and its sequence of concepts, its terms and its examples shape the lesson. A secondary source confirms the primary and supplies what it lacks, such as a more intuitive explanation, a deeper look, an example, an exercise, a comparison with a language the student knows, a measurement or a version-specific detail. A lesson stitched together from many sources switches between their terms, quotes a fragment of each and explains none fully. Choose as the primary a textbook or tutorial that explains the topic rather than a reference that only defines it, from the student's resources when one covers the lesson, otherwise from the web as below.
+
+## The reading
+
+Each lesson has a reading: a passage of its primary source that the student reads themselves, at most ten pages, or about that much text where the source has no pages. Choose a passage the student can follow with what they have read so far and can open themselves, as a file among their resources or a free page on the web, and name it exactly: the chapter or sections, and the pages.
 
 ## Everything comes from the sources
 

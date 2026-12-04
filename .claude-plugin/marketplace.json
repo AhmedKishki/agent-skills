@@ -117,7 +117,7 @@
       "source": "./skills/guided-learning",
       "homepage": "https://github.com/AhmedKishki/agent-skills/tree/main/skills/guided-learning",
       "repository": "https://github.com/AhmedKishki/agent-skills",
-      "description": "Learn a subject with a teacher agent through short courses of up to five lessons, each on one theme: level diagnosis, an approved syllabus, cited lessons, checks with re-explanation, and feedback that steers the next lesson.",
+      "description": "Learn a subject with a teacher agent that works towards your autonomy, through short courses of up to five lessons, each on one theme: a syllabus planned with you, a reading and the teacher's notes on it in each lesson, problems you solve on your own, and feedback that steers the next lesson.",
       "tags": [
         "learning",
         "teaching",

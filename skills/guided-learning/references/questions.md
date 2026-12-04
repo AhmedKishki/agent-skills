@@ -1,6 +1,6 @@
 # Asking questions
 
-These rules apply to questions in the diagnosis and in checks; exercises follow [exercises.md](exercises.md). Base every question on sourced material, so that its correct answer has a reference.
+These rules apply to the questions of a check; exercises follow [exercises.md](exercises.md). Base every question on sourced material, so that its correct answer has a reference.
 
 ## Multiple-choice questions
 
@@ -18,4 +18,4 @@ Without the dialog, write the options as lettered text (A–D) and ask the stude
 
 These ask the student to explain, predict, compare or work something out in their own words, so the answer shows how they reason and not only what they pick. Once the dialog returns, write them as plain text in the same turn, numbered after the multiple-choice questions, and end your turn.
 
-Give feedback on all the answers together once the free-thought answers arrive, so the dialog answers aren't graded before the student has finished.
+Grade all the answers together once the free-thought answers arrive, so the dialog answers aren't graded before the student has finished.

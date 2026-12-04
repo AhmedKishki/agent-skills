@@ -2,29 +2,34 @@
 
 Install it in Claude Code 2.1.275 or later with `/plugin install guided-learning --marketplace AhmedKishki/agent-skills`; for other agents, see the [collection README](../../README.md#install).
 
-Learn a topic, book or subject with an agent that acts as your teacher. You learn a subject through short courses: each course follows one theme within the subject and has at most five lessons. For each course the agent measures your level in its theme, plans a syllabus from there, and teaches it lesson by lesson until each lesson's ideas hold. A later course develops a theme further or takes up another aspect of the subject, and you can run several courses in one subject at once to explore different directions.
+Learn a topic, book or subject with an agent that acts as your teacher and works towards your autonomy: the reading, the searching and the solving are yours, and the teacher chooses what you read, writes notes on it, sets problems and reviews your work. The course stays one step ahead of you and no more.
+
+You learn a subject through short courses. Each course follows one theme within the subject and has at most five lessons. A later course develops a theme further or takes up another aspect of the subject, and you can run several courses in one subject at once.
 
 Start with a request such as:
 
 > I want to learn Bayesian statistics well enough to read applied papers. Here is the book I'm using: ~/books/statistical-rethinking.pdf
 
-The agent asks for anything the request leaves open and proposes two or three themes for a first course. Once you pick one, it poses diagnostic questions on that theme: multiple-choice in a clickable dialog, free-thought in the chat. It shows your results and your level per concept, and proposes a syllabus of up to five lessons that skips what you already know. The syllabus gives each lesson's general content only: the details of each lesson are settled just before it is taught, from your feedback on the lessons before it. Teaching starts once you approve the syllabus, and you can change it at any point.
+The agent asks for anything the request leaves open, proposes two or three themes for a first course and discusses with you what exactly you want to learn in the one you pick. It doesn't test your level: it assumes no prior knowledge unless you say otherwise. It then proposes a syllabus of up to five lessons, each with its reading. Teaching starts once you approve the syllabus, and you can change it at any point.
 
-A lesson teaches a few concepts in depth: it builds your intuition for why each thing works as it does, in direct, concrete language, following one primary source and one or two secondary ones. More breadth comes from more lessons. Each concept is explained in a fixed order: the problem it solves, how it solves it, its own problems, the other solutions, how to apply it and the intuition. The explanation uses the simplest language, form and examples that carry the point. Explanations, examples and exercises all come from the sources: the agent doesn't invent them, and when no source covers a point it tells you and asks before teaching it without one. An example stays a few lines long, and a diagram shows a concept wherever one can: memory layouts, state machines, timelines, data flow.
+A lesson has four parts:
 
-After each lesson you can ask questions. When you have none, the agent generates the lesson's exercise as a separate task, in its own turn: a realistic task in ordered steps, taken from the sources' own exercises where they have them, that deepens your understanding of the lesson. Each step has you use one of the lesson's concepts and explains the practical side of it, such as the syntax, the tools or the method. You do the work, with hints when you are stuck, and the agent runs and reviews it. A short check of questions on new cases follows. If you miss something, the agent re-explains that idea from a different angle and checks again before it moves on. After a passed check it asks how the lesson worked for you and where you want to go next, and uses your answer for the next lesson. When a course ends, it proposes follow-up courses for you to choose from.
+- **Reading.** At most ten pages of the lesson's primary source, which you read yourself. This is the main course.
+- **Notes.** The lesson: the reading's most important ideas, each explained from the problem it solves to the intuition for it, with a more intuitive approach or a deeper look from the lesson's other sources where they offer one. When you ask a question, the agent first shows you where to look, and explains it when you are stuck or ask it to.
+- **Exercise.** A clearly worded, self-contained problem from the sources, for one session of 30 to 60 minutes. It has no steps to follow: you find the way, with hints when you are stuck, and the agent runs and reviews your work.
+- **Check and feedback.** A few questions on new cases. The agent then tells you what your work showed and asks how the lesson went. Where you had difficulty, it asks what made it hard and adjusts the rest of the course, instead of explaining again and testing again.
 
 Every claim cites your resources or a web source, with a page or section, so you can check it. Ebooks are read through an ebook MCP server such as ebook-hero when one is connected.
 
 Each subject gets a folder holding `subject.md` (the goal, the resources, the list of courses and the directions for later ones) and one folder per course, such as `01-<course-slug>/`. A course folder holds:
 
-- `progress.md`: theme, level, syllabus with status, and a log of exercise and check results and your feedback.
-- `lessons/<n>-<slug>.md`: each lesson as taught, with its references. It is written once and never changes.
-- `lessons/<n>-<m>-<slug>.md`: supplements to lesson `<n>`. An answer that needs depth, a re-explanation or a correction to a lesson gets a supplement; a quick question is answered in the chat.
-- `exercises/<n>-<slug>/`: the lesson's exercise in `README.md`, with its starter files, tests and your work.
+- `progress.md`: theme, scope, syllabus with status, the decisions in force and what is still open. It holds the current state, not a history.
+- `lessons/<n>-<slug>.md`: each lesson as taught, with its reading and references. It is written once and never changes.
+- `lessons/<n>-<m>-<slug>.md`: supplements to lesson `<n>`: a longer explanation you needed, another look at an idea, or a correction.
+- `exercises/<n>-<slug>/`: the lesson's exercise in `README.md`, with its tests and your work.
 
-Say "continue my <subject> course" to resume in a later conversation, or "start a new course in <subject>" to begin another theme. A subject folder from an earlier version, with one course at its root, keeps working; the agent asks before moving that course into a folder of its own when you start a second one.
+Say "continue my <subject> course" to resume in a later conversation, or "start a new course in <subject>" to begin another theme. A course from an earlier version keeps its finished lessons as they are; the agent asks before it adds readings to the remaining ones.
 
-Guided Learning replaces Collaborative Learning, which has been removed from this collection; its source and citation rules carry over. The diagnosis and check design adapt ideas from [LearnHarness](https://github.com/amosblomqvist/learnharness).
+Guided Learning replaces Collaborative Learning, which has been removed from this collection; its source and citation rules carry over. The check design adapts ideas from [LearnHarness](https://github.com/amosblomqvist/learnharness).
 
 See [SKILL.md](SKILL.md) for the agent workflow.

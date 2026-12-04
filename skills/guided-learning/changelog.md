@@ -7,6 +7,17 @@ description: Records the enduring user-visible history of the guided-learning sk
 
 This is the single enduring changelog for `guided-learning`. Current behaviour is governed by `SKILL.md`; historical entries describe the behaviour of their version.
 
+## 3.0.0 — 2026-12-04
+
+- The teacher works towards the student's autonomy: the reading, the searching and the solving are the student's, and the teacher chooses what they read, writes notes on it, sets problems and reviews their work. The course stays one step ahead of the student and never more.
+- Each lesson has a reading: at most ten pages of its primary source, which the student reads themselves and which is the main course. The syllabus names each lesson's reading. The lesson is the teacher's notes on it: its most important ideas, with a more intuitive approach or a deeper look from the lesson's other sources where they offer one.
+- An exercise is a problem the student solves on their own in one session of 30 to 60 minutes: a clearly worded, self-contained problem statement with requirements and sources to look in, without steps to follow or starter code that does part of the task. The guided steps of 1.6.0 are gone.
+- The teacher helps the student find the answer to a question before giving it: it names the passage to look in, and explains when the student is stuck, asks for the answer or no source they can open has it.
+- The diagnosis is gone. A course is planned in discussion with the student about what exactly they want to learn, and assumes no prior knowledge unless they say otherwise. The progress file records the scope and the background in place of the level table.
+- The re-explanation step is gone. When the student has difficulty, the teacher says what their work showed, asks what the source of the difficulty is and tailors the rest of the course to the answer, instead of explaining again and checking again.
+- The subject file and the progress file hold the current state and the decisions in force, not a history. The dated log is gone: a changed decision is rewritten in place, what a lesson left open is listed until it is settled, and a dropped lesson's row is deleted.
+- A course planned under an earlier version keeps its delivered lessons and exercises; the teacher proposes readings for its remaining lessons as a syllabus revision, and replaces an earlier dated log with the decisions still in force.
+
 ## 2.0.0 — 2026-12-01
 
 - A subject is learned through courses. A course follows one theme within the subject and has at most five lessons with their exercises; it doesn't try to cover the subject. A later course develops a theme further or takes up another aspect, and several courses in one subject can be open at once.
