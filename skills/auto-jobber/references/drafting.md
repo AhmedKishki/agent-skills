@@ -25,7 +25,7 @@ Work with the applicant practically: answer the questions the document must answ
 
 Unless the offer's requests need another order, a motivation letter or letter-shaped statement runs:
 
-1. The application and the topics that excite the applicant, in the opening paragraph.
+1. The applicant’s reason for wanting this role in the first sentence, with the topics that excite them developed in the opening paragraph. Follow [Voice](voice.md) to review the opening.
 2. The evidence of fit: the applicant's experience and skills, each item broken down.
 3. The motivation and interest in this employer, such as a project the applicant would like to join.
 4. The personal part, such as what first drew them to the field, last.

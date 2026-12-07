@@ -48,9 +48,11 @@ Keep opinions, hopes and hypotheses recognisable as such. Boldness can make a re
 
 ## Review the argument before calling the letter complete
 
-Point to the passages that substantively answer each of the three outcomes. If one is absent, obtain the missing applicant input or revise the argument before presenting the letter as complete; a correct CV recap does not pass.
+Review the first sentence first. It should sound like the applicant and immediately give their genuine reason for wanting this role. If the motivation is missing, ask the applicant for it.
 
-Check every statement about the job against the offer's text, and every link between the offer and the applicant against both sources. Check that each selected example explains fit or contribution, that the personal connection has an applicant source, and that the paragraphs develop the same case. Apply a substitution test: if changing only the employer and job title leaves the letter equally convincing for an unrelated vacancy, its connection is too generic. Specificity comes from the reasoned connection, not extra employer names or praise. Review the tone against the applicant's words, not a default formal-business style. These are semantic checks; native provenance validation cannot perform them.
+Trace the argument through the rest of the letter. Each paragraph should follow naturally and add to the case for why the applicant is the best candidate. Use concrete evidence of what they bring to the advertised work. Express confidence in that evidence and acknowledge the challenges of the role with humility in the applicant’s own voice.
+
+Check every statement about the job against the posting and every link to the applicant against both the posting and the applicant’s records or confirmed wording. Ask the applicant about a proposed connection that those sources leave unclear. Point to the passages that answer the three questions above. If changing only the employer and title would make the letter fit an unrelated vacancy just as well, revisit the reason for applying and the examples. These checks require reading the letter in context.
 
 ## Retain voice without inventing character
 
