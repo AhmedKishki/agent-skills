@@ -33,9 +33,14 @@ Before you set the exercise, solve it yourself from the reading, the lesson and 
 
 ## While the student works
 
-The student does the work, and reads and searches for what they don't know. When they are stuck, give the smallest hint that unblocks them: a question, the name of the concept they need, the source to read or the line where the problem shows. Give a full solution only when they ask for one.
+The student does the work, and reads and searches for what they don't know. They may ask for a hint whenever they need one. Count their requests within the exercise, and let each answer go further than the one before:
 
-When the student is still stuck at the same place after two hints, or has asked for the solution, stop the exercise. Go to the feedback, as [planning.md](planning.md) describes, without the check and without setting another problem first: a problem the student couldn't get into was more than one step ahead, and what made it hard decides the next one.
+1. **First request.** Direct the student to a reference where they can find what they need: a page number in a source, or a website.
+2. **Second request.** Give a more in-depth hint.
+3. **Third request.** Give a hint that goes more in depth again.
+4. **Fourth request.** Give the answer directly, and stop the exercise.
+
+When the student asks for the answer itself, give it as at the fourth request. Once you have given the answer, go to the feedback, as [planning.md](planning.md) describes, without the check and without setting another problem first. Ask the student what made the exercise difficult, record their answer under `Decisions` in the progress file, and take it into account in the next exercise: a problem the student couldn't solve was more than one step ahead, and what made it hard decides the next one.
 
 ## Reviewing
 

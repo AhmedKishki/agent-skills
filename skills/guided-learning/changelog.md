@@ -7,6 +7,10 @@ description: Records the enduring user-visible history of the guided-learning sk
 
 This is the single enduring changelog for `guided-learning`. Current behaviour is governed by `SKILL.md`; historical entries describe the behaviour of their version.
 
+## 3.1.0 — 2026-12-10
+
+- Hints during an exercise follow a fixed sequence: the first request gets a reference to look up (a page number or a website), the second and third get hints that go deeper each time, and the fourth gets the answer. The teacher then asks what made the exercise difficult and takes the answer into account in the next exercise. This replaces stopping the exercise after two hints.
+
 ## 3.0.0 — 2026-12-04
 
 - The teacher works towards the student's autonomy: the reading, the searching and the solving are the student's, and the teacher chooses what they read, writes notes on it, sets problems and reviews their work. The course stays one step ahead of the student and never more.

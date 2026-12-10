@@ -16,7 +16,7 @@ A lesson has four parts:
 
 - **Reading.** At most ten pages of the lesson's primary source, which you read yourself. This is the main course.
 - **Notes.** The lesson: the reading's most important ideas, each explained from the problem it solves to the intuition for it, with a more intuitive approach or a deeper look from the lesson's other sources where they offer one. When you ask a question, the agent first shows you where to look, and explains it when you are stuck or ask it to.
-- **Exercise.** A clearly worded, self-contained problem from the sources, for one session of 30 to 60 minutes. It has no steps to follow: you find the way, with hints when you are stuck, and the agent runs and reviews your work.
+- **Exercise.** A clearly worded, self-contained problem from the sources, for one session of 30 to 60 minutes. It has no steps to follow: you find the way, and the agent runs and reviews your work. You may ask for hints: the first time, the agent points you to a reference (a page or a website); the second and third time, it gives a hint that goes deeper each time; the fourth time, it gives you the answer and asks what made the exercise difficult, and the next exercise takes your answer into account.
 - **Check and feedback.** A few questions on new cases. The agent then tells you what your work showed and asks how the lesson went. Where you had difficulty, it asks what made it hard and adjusts the rest of the course, instead of explaining again and testing again.
 
 Every claim cites your resources or a web source, with a page or section, so you can check it. Ebooks are read through an ebook MCP server such as ebook-hero when one is connected.
