@@ -14,7 +14,7 @@ The agent asks for anything the request leaves open, proposes two or three theme
 
 A lesson has four parts:
 
-- **Reading.** At most ten pages of the lesson's primary source, which you read yourself. This is the main course.
+- **Reading.** At most ten pages of the lesson's primary source, which you read yourself.
 - **Notes.** The teacher connects the ideas in the reading and works through steps it leaves implicit. Other sources can supply a clearer explanation or a deeper look. When you ask a question, the teacher shows you where to look and explains the answer when you are stuck or ask for it.
 - **Exercise.** A clearly worded, self-contained problem from the sources, for one session of 30 to 60 minutes. It has no steps to follow: you find the way, and the agent runs and reviews your work. You may ask for hints: the first time, the agent points you to a reference (a page or a website); the second and third time, it gives a hint that goes deeper each time; the fourth time, it gives you the answer and asks what made the exercise difficult, and the next exercise takes your answer into account.
 - **Check and feedback.** A few questions on new cases. The agent then tells you what your work showed and asks how the lesson went. Where you had difficulty, it asks what made it hard and adjusts the rest of the course, instead of explaining again and testing again.
@@ -30,6 +30,6 @@ Each subject gets a folder holding `subject.md` (the goal, the resources, the li
 
 Say "continue my <subject> course" to resume in a later conversation, or "start a new course in <subject>" to begin another theme. A course from an earlier version keeps its finished lessons as they are; the agent asks before it adds readings to the remaining ones.
 
-Guided Learning replaces Collaborative Learning, which has been removed from this collection; its source and citation rules carry over. The check design adapts ideas from [LearnHarness](https://github.com/amosblomqvist/learnharness).
+The check design adapts ideas from [LearnHarness](https://github.com/amosblomqvist/learnharness).
 
 See [SKILL.md](SKILL.md) for the agent workflow.

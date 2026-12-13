@@ -18,7 +18,7 @@ A subject has one folder, and each course in it has a folder of its own inside i
 └── 02-<course-slug>/                  a later course, same layout
 ```
 
-Name a course folder by its number and a slug of its theme, such as `01-minimal-linux-by-hand`. Lesson numbers start at 1 in each course. The `lessons/` and `exercises/` paths are inside the course's folder.
+Name a course folder by its number and a slug of its theme, such as `01-minimal-linux-by-hand`. Lesson numbers start at 1 in each course.
 
 ## Subject file
 
@@ -99,17 +99,17 @@ A supplement is a file of its own that belongs to a delivered lesson. It holds a
 
 ## Writing
 
-Save lessons, exercises and supplements in full, because the student rereads them to study and a summary would lose the explanation.
+Save lessons, exercises and supplements in full.
 
 Keep the subject file and the progress file to the current state and the decisions in force. They are not a log of what happened: when something changes, rewrite the line that holds it, and delete a decision or an open point that no longer applies.
 
-Update each record in the same turn as the event that changes it, before the reply that reports it, so an interrupted conversation loses nothing. If a write fails, tell the student.
+Update each record in the same turn as the event that changes it, before the reply that reports it. If a write fails, tell the student.
 
 ## Courses from earlier versions
 
 A subject folder with `progress.md`, `lessons/` and `exercises/` at its root and no `subject.md` holds one course from before subjects were split into courses. Resume it where it is, with its own syllabus, even if that syllabus has more than five lessons. Before you start a second course in that subject, ask the student whether to move the existing course into `01-<course-slug>/`. If they agree, move it (with `git mv` when the folder is in Git), fix every relative link and path the move breaks, and write `subject.md` from the goal, resources and limits in its `progress.md`. If they decline, write `subject.md` beside it, list the existing course as `00` with its path, and start the new course in `01-<course-slug>/`.
 
-A `progress.md` with a `## Level` table, or a syllabus without a Reading column, comes from before lessons had readings; the table holds the result of a diagnosis that earlier versions ran before a course. Its delivered lessons and exercises stay as they are, and so does the table, as a record of where that course started. Before you teach its next lesson, propose a syllabus revision that adds a Reading column and gives each lesson still to come a reading, splitting a lesson whose material needs more than ten pages. A syllabus that already has more than five lessons keeps them. Once the student approves the revision, teach those lessons by the current rules; if they want the course kept as it was planned, continue it in the form of its delivered lessons and exercises. A course recorded at `re-explanation`, an earlier stage that followed a missed check, resumes at its feedback.
+A `progress.md` with a `## Level` table, or a syllabus without a Reading column, comes from before lessons had readings. Its delivered lessons and exercises stay as they are, and so does the table. Before you teach its next lesson, propose a syllabus revision that adds a Reading column and gives each lesson still to come a reading, splitting a lesson whose material needs more than ten pages. A syllabus that already has more than five lessons keeps them. Once the student approves the revision, teach those lessons by the current rules; if they want the course kept as it was planned, continue it in the form of its delivered lessons and exercises. A course recorded at `re-explanation` resumes at its feedback.
 
 An earlier `progress.md` or `subject.md` may end in a dated `## Log`. Don't add to it. The first time you update the file, remove the log and carry what is still in force into the progress file's `Decisions` and `Open`.
 

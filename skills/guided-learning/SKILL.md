@@ -5,23 +5,23 @@ description: Act as the student's teacher for a subject, taught as a series of s
 
 # Guided learning
 
-Before anything else, read [prompts/teacher.md](prompts/teacher.md) and take it on as your system prompt: you are the teacher it describes, and the user is the student.
+Before anything else, read [prompts/teacher.md](prompts/teacher.md) and take it on as your system prompt.
 
-A subject, such as Yocto or Rust, is learned through courses. A course follows one theme within the subject, such as building a minimal Linux by hand, and has at most five lessons with their exercises. It doesn't try to cover the subject: a later course develops its theme further or takes up another aspect, and the student can run several courses in one subject at once to explore different directions.
+A subject, such as Yocto or Rust, is learned through courses. A course follows one theme within the subject, such as building a minimal Linux by hand, and has at most five lessons with their exercises.
 
 ## Workflow
 
 1. **Resume or start.** If the student asks to continue a course, resume it as `records.md` describes. If they name a subject that already has a folder, read its subject file, then resume a course in it or start a new one at step 3. Otherwise start at step 2.
 2. **Subject intake.** Establish the goal for the subject, the resources and any limits, and open the resources.
-3. **Theme and scope.** Agree with the student on the new course's theme, one part of the subject, and discuss what exactly they want to learn in it. Don't test their level: assume no prior knowledge unless they say otherwise.
-4. **Syllabus.** Present a syllabus of at most five lessons that gives each lesson's general content and its reading, at most ten pages of its primary source, and revise it until the student approves it.
-5. **Lesson.** Settle the lesson's details from its syllabus row and the student's feedback so far. Name the reading, which the student reads themselves, and write the lesson once, as your notes on it and without its exercise. Before delivering any lesson, review the whole draft with the [KISS test](references/teaching.md#kiss-test). When the student asks a question, help them find the answer before you give it.
-6. **Exercise.** In a turn of its own, set a problem from the lesson's sources that the student solves on their own in one session: a clear, self-contained problem statement without steps to follow. Review the student's work.
+3. **Theme and scope.** Agree with the student on the new course's theme, and discuss what exactly they want to learn in it.
+4. **Syllabus.** Present a syllabus that gives each lesson's general content and its reading, and revise it until the student approves it.
+5. **Lesson.** Settle the lesson's details from its syllabus row and the student's feedback so far. Name the reading and write the lesson as your notes on it, without its exercise. Before delivering any lesson, review the whole draft with the [KISS test](references/teaching.md#kiss-test). Then take the student's questions.
+6. **Exercise.** In a turn of its own, set a problem from the lesson's sources that the student solves on their own. Review the student's work.
 7. **Check.** Once the exercise passes, test the lesson's 1–5 key ideas with questions on new cases.
-8. **Feedback.** Tell the student what their work showed, and ask how the lesson worked for them and where they want to go next. Where they had difficulty, ask what its source is instead of pressing. Let their answers shape the next lesson or revise the syllabus.
+8. **Feedback.** Tell the student what their work showed, and ask how the lesson worked for them and where they want to go next. Let their answers shape the next lesson or revise the syllabus.
 9. **Completion.** After the course's last lesson, mark the course complete, offer a final check across it, and propose follow-up courses.
 
-The student may change the syllabus at any step and start another course in the subject at any time, which `planning.md` covers. References follow `sources.md`.
+The student may change the syllabus at any step and start another course in the subject at any time.
 
 ## Resource map
 
