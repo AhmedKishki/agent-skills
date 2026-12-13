@@ -7,6 +7,10 @@ description: Records the enduring user-visible history of the guided-learning sk
 
 This is the single enduring changelog for `guided-learning`. Current behaviour is governed by `SKILL.md`; historical entries describe the behaviour of their version.
 
+## 3.1.1 — 2026-12-13
+
+- Every lesson passes a KISS test before delivery: a phrase whose removal does not affect the explanation of the topic is removed. The notes join the sources' information and fill in its gaps, without commentary, meta description or filler. Supplements and explanations in the chat pass the same test.
+
 ## 3.1.0 — 2026-12-10
 
 - Hints during an exercise follow a fixed sequence: the first request gets a reference to look up (a page number or a website), the second and third get hints that go deeper each time, and the fourth gets the answer. The teacher then asks what made the exercise difficult and takes the answer into account in the next exercise. This replaces stopping the exercise after two hints.
