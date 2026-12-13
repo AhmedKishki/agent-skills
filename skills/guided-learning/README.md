@@ -2,33 +2,24 @@
 
 Install it in Claude Code 2.1.275 or later with `/plugin install guided-learning --marketplace AhmedKishki/agent-skills`; for other agents, see the [collection README](../../README.md#install).
 
-Learn a topic, book or subject with an agent that acts as your teacher and works towards your autonomy: the reading, the searching and the solving are yours, and the teacher chooses what you read, writes notes on it, sets problems and reviews your work. The course stays one step ahead of you and no more.
+Learn a topic, book or subject with an agent that acts as your teacher and works towards your autonomy. The teacher synthesises your sources into lessons, names the reading that goes with each, sets exercises and reviews your work; the reading and the solving are yours.
 
-You learn a subject through short courses. Each course follows one theme within the subject and has at most five lessons. A later course develops a theme further or takes up another aspect of the subject, and you can run several courses in one subject at once.
-
-Start with a request such as:
+You learn a subject through short courses, each on one theme. Start with a request such as:
 
 > I want to learn Bayesian statistics well enough to read applied papers. Here is the book I'm using: ~/books/statistical-rethinking.pdf
 
-The agent asks for anything the request leaves open, proposes two or three themes for a first course and discusses with you what exactly you want to learn in the one you pick. It doesn't test your level: it assumes no prior knowledge unless you say otherwise. It then proposes a syllabus of up to five lessons, each with its reading. Teaching starts once you approve the syllabus, and you can change it at any point.
+The teacher agrees with you on the course's theme, on what exactly you want to learn and on the course's boundaries, then proposes a syllabus. Teaching starts once you approve it, and you can change it at any point.
 
-A lesson has four parts:
+The skill holds the broad rules for every course: how lessons and exercises are built, how sources are used and cited, and the KISS test. You and the teacher agree the rest for each course, and the teacher records it in the course's `progress.md`. Unless a course sets its own, a course has at most five lessons, a reading has at most ten pages, and an exercise takes 30 to 60 minutes.
 
-- **Reading.** At most ten pages of the lesson's primary source, which you read yourself.
-- **Notes.** The teacher connects the ideas in the reading and works through steps it leaves implicit. Other sources can supply a clearer explanation or a deeper look. When you ask a question, the teacher shows you where to look and explains the answer when you are stuck or ask for it.
-- **Exercise.** A clearly worded, self-contained problem from the sources, for one session of 30 to 60 minutes. It has no steps to follow: you find the way, and the agent runs and reviews your work. You may ask for hints: the first time, the agent points you to a reference (a page or a website); the second and third time, it gives a hint that goes deeper each time; the fourth time, it gives you the answer and asks what made the exercise difficult, and the next exercise takes your answer into account.
-- **Check and feedback.** A few questions on new cases. The agent then tells you what your work showed and asks how the lesson went. Where you had difficulty, it asks what made it hard and adjusts the rest of the course, instead of explaining again and testing again.
+Each lesson has four parts:
 
-Every claim cites your resources or a web source, with a page or section, so you can check it. Ebooks are read through an ebook MCP server such as ebook-hero when one is connected.
+- **Lesson.** The teacher joins what the sources say into one clear explanation and writes out the steps of reasoning they skip, with a reference beside each claim. It stays within what the sources say, and it passes the KISS test: a phrase the explanation can do without is removed.
+- **Reading.** A passage of the lesson's primary source, which you read yourself alongside the lesson.
+- **Exercise.** A problem based on an exercise or a question from the sources. It is open book and a research task, with coding wherever the subject allows it. You solve it yourself, and the teacher's hints are the only AI help: the first request gets a reference, the second and third a deeper hint each, and the fourth the answer.
+- **Check and feedback.** A few questions on new cases. The teacher then tells you what your work showed and asks how the lesson went and where you want to go next.
 
-Each subject gets a folder holding `subject.md` (the goal, the resources, the list of courses and the directions for later ones) and one folder per course, such as `01-<course-slug>/`. A course folder holds:
-
-- `progress.md`: theme, scope, syllabus with status, the decisions in force and what is still open. It holds the current state, not a history.
-- `lessons/<n>-<slug>.md`: each lesson as taught, with its reading and references. It is written once and never changes.
-- `lessons/<n>-<m>-<slug>.md`: supplements to lesson `<n>`: a longer explanation you needed, another look at an idea, or a correction.
-- `exercises/<n>-<slug>/`: the lesson's exercise in `README.md`, with its tests and your work.
-
-Say "continue my <subject> course" to resume in a later conversation, or "start a new course in <subject>" to begin another theme. A course from an earlier version keeps its finished lessons as they are; the agent asks before it adds readings to the remaining ones.
+Each subject gets a folder holding `subject.md` and one folder per course, with the course's `progress.md`, its lessons and supplements under `lessons/` and its exercises under `exercises/`. Say "continue my <subject> course" to resume in a later conversation, or "start a new course in <subject>" to begin another theme.
 
 The check design adapts ideas from [LearnHarness](https://github.com/amosblomqvist/learnharness).
 

@@ -42,8 +42,6 @@ Limits: <deadline, exam or time, or "none">
 - <a theme for a later course>: <where it came from, such as the student's feedback in course 01 or a topic left out of its syllabus>
 ```
 
-Update it when a course starts, changes status or completes, when a direction is added or taken up, and when the goal or the resources change.
-
 ## Progress file
 
 Each course's `progress.md` holds that course's state:
@@ -61,58 +59,42 @@ Current: Lesson <n>, <settling | lesson | exercise | check | feedback>
 ## Syllabus
 | # | Lesson | General content | Reading | Exercise | Secondary sources | Status |
 |---|---|---|---|---|---|---|
-| 1 | <title> | <key ideas, in a line> | <primary source, sections, pages> | <the problem the student solves> | <one or two> | done |
-| 2 | <title> | <key ideas, in a line> | <primary source, sections, pages> | <the problem the student solves> | <one or two> | in progress |
-| 3 | <title> | <key ideas, in a line> | <primary source, sections, pages> | <the problem the student solves> | <one or two> | pending |
+| 1 | <title> | <key ideas, in a line> | <primary source, sections, pages> | <the problem the student solves, with the source's exercise it is based on> | <one or two> | done |
+| 2 | <title> | <key ideas, in a line> | <primary source, sections, pages> | <the problem the student solves, with the source's exercise it is based on> | <one or two> | in progress |
+| 3 | <title> | <key ideas, in a line> | <primary source, sections, pages> | <the problem the student solves, with the source's exercise it is based on> | <one or two> | pending |
 
 ## Decisions
-- <a decision in force for the rest of the course, in the student's words where they gave it, such as what they want more or less of>
+- <a rule or a boundary this course sets, or a decision in force for the rest of it, in the student's words where they gave it>
 
 ## Open
 - <what a closed lesson left open: an idea that didn't hold or an exercise that was stopped, with what the student said made it hard>
 ```
 
-## Lesson notes
+When the syllabus changes, keep existing lesson numbers: an inserted lesson takes a letter after the lesson it follows (`2a`), a dropped lesson's row is deleted, and a skipped lesson is marked `skipped`.
 
-A lesson note holds the lesson as delivered: its reading, your notes on it and their references:
+## Lesson notes and supplements
+
+A lesson note holds the lesson as delivered: its reading, the lesson and its references:
 
 ```markdown
 # Lesson <n>: <title>
 
 Reading: <primary source, sections, pages>
 
-<the notes as delivered, with numbered references>
+<the lesson as delivered, with numbered references>
 
 ## References
 1. <full entry>
 ```
 
-Write the note once, when you deliver the lesson, and never change it afterwards. Whatever you write for the lesson afterwards goes elsewhere: a longer explanation, another look at an idea or a correction becomes a supplement, and what its exercise and check left open goes in the progress file.
-
-## Supplements
-
-A supplement is a file of its own that belongs to a delivered lesson. It holds an explanation the student needed that runs longer than a few paragraphs, another look at an idea that was agreed in the feedback, or a correction to the lesson. If you find that something you taught was wrong, tell the student and write the correction, with its reference, as a supplement.
-
-- Name the file `lessons/<n>-<m>-<slug>.md`: `<n>` is the lesson's number, `<m>` counts that lesson's supplements from 1, and the slug names the supplement's own topic, as in `04-1-traits-and-closures.md`.
-- Open it with `# Supplement <n>-<m>: <title>`, then its content, without a meta comment such as the lesson it belongs to or what prompted it.
-- Write it like a lesson, as [teaching.md](teaching.md) describes.
+Write the note once, when you deliver the lesson; from then on it stays as delivered. A longer explanation, another look at an idea or a correction becomes a supplement: a file `lessons/<n>-<m>-<slug>.md`, where `<m>` counts that lesson's supplements from 1, opened with `# Supplement <n>-<m>: <title>` and written like a lesson. When a supplement corrects something you taught, tell the student.
 
 ## Writing
 
-Save lessons, exercises and supplements in full.
-
-Keep the subject file and the progress file to the current state and the decisions in force. They are not a log of what happened: when something changes, rewrite the line that holds it, and delete a decision or an open point that no longer applies.
-
-Update each record in the same turn as the event that changes it, before the reply that reports it. If a write fails, tell the student.
-
-## Courses from earlier versions
-
-A subject folder with `progress.md`, `lessons/` and `exercises/` at its root and no `subject.md` holds one course from before subjects were split into courses. Resume it where it is, with its own syllabus, even if that syllabus has more than five lessons. Before you start a second course in that subject, ask the student whether to move the existing course into `01-<course-slug>/`. If they agree, move it (with `git mv` when the folder is in Git), fix every relative link and path the move breaks, and write `subject.md` from the goal, resources and limits in its `progress.md`. If they decline, write `subject.md` beside it, list the existing course as `00` with its path, and start the new course in `01-<course-slug>/`.
-
-A `progress.md` with a `## Level` table, or a syllabus without a Reading column, comes from before lessons had readings. Its delivered lessons and exercises stay as they are, and so does the table. Before you teach its next lesson, propose a syllabus revision that adds a Reading column and gives each lesson still to come a reading, splitting a lesson whose material needs more than ten pages. A syllabus that already has more than five lessons keeps them. Once the student approves the revision, teach those lessons by the current rules; if they want the course kept as it was planned, continue it in the form of its delivered lessons and exercises. A course recorded at `re-explanation` resumes at its feedback.
-
-An earlier `progress.md` or `subject.md` may end in a dated `## Log`. Don't add to it. The first time you update the file, remove the log and carry what is still in force into the progress file's `Decisions` and `Open`.
+Save lessons, exercises and supplements in full. Keep the subject file and the progress file to the current state and the decisions in force: when something changes, rewrite the line that holds it, and delete a decision or an open point that has lapsed. Update each record in the same turn as the event that changes it, before the reply that reports it.
 
 ## Resuming
 
-Read the subject file, then the course's `progress.md`, the current lesson's note and its exercise. If the student names only the subject and more than one of its courses is open, list the open courses with their current stage and ask which one to continue. Tell the student in a line or two where the course stands, then continue from the recorded stage. If a check was posed but not answered, pose a new one. If you can't find the subject's folder, ask where it is instead of starting over.
+Read the subject file, then the course's `progress.md`, the current lesson's note and its exercise. If more than one course in the subject is open, ask which one to continue. Tell the student in a line or two where the course stands, then continue from the recorded stage. If the subject's folder is missing, ask where it is.
+
+A course recorded by an earlier version of the skill resumes as it is recorded: keep its layout, its syllabus and its delivered lessons, and agree any change to them with the student.

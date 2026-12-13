@@ -7,6 +7,16 @@ description: Records the enduring user-visible history of the guided-learning sk
 
 This is the single enduring changelog for `guided-learning`. Current behaviour is governed by `SKILL.md`; historical entries describe the behaviour of their version.
 
+## 4.0.0 — 2026-12-13
+
+- The skill holds the broad rules for every course: how lessons and exercises are built, how sources are used and cited, and the KISS test, each stated as what to do. Each course defines the rest with the student, such as its boundaries, its depth and its formats, and the teacher records each rule under `Decisions`.
+- A lesson is a synthesis of its sources into one clear, legible and accessible explanation, and its reading is a required supplement. The teacher joins what the sources say, writes out the steps of reasoning they skip and stays within what the sources say. The synthesis carries no label of its own.
+- An exercise is based on an exercise or a question that a source sets. It is open book and a research task, with coding wherever the subject allows it. The student solves it themselves; the teacher's hints are the only AI help.
+- Five lessons a course, ten pages a reading and 30 to 60 minutes an exercise are defaults that a course may change.
+- Left to each course: the detailed procedures for planning, settling a lesson, revising the syllabus and follow-up courses, the fixed order for explaining a concept, and the detailed rules for code examples, diagrams and argument texts. A lesson still covers, where its sources give them, the problem an idea solves, how it solves it, its own problems, the other solutions, how to apply it and the intuition.
+- `references/planning.md` and `references/questions.md` are removed: planning is part of the workflow in `SKILL.md`, and the rules for check questions are part of `references/teaching.md`.
+- A course recorded by an earlier version resumes as it is recorded; the teacher agrees any change to its layout, syllabus or delivered lessons with the student.
+
 ## 3.1.1 — 2026-12-13
 
 - Every lesson passes a KISS test before delivery: a phrase whose removal does not affect the explanation of the topic is removed. The notes join the sources' information and fill in its gaps, without commentary, meta description or filler. Supplements and explanations in the chat pass the same test.
