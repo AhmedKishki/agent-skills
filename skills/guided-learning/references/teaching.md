@@ -12,7 +12,7 @@ Settle the lesson's details first, as [planning.md](planning.md) describes. Open
 
 Explain each concept in this order, so that each part answers the question the part before it raises:
 
-1. **The problem it solves.** Say what goes wrong, or what the student can't do, without the concept, and that the concept is the answer, in a sentence or two the student could repeat. This is the point of the concept, and it comes before any detail of how it works. Take it from the source's own statement of it.
+1. **The problem it solves.** Say what goes wrong, or what the student can't do, without the concept, and that the concept is the answer, in a sentence or two the student could repeat. This is the point of the concept, and it comes before any detail of how it works. Set it up as a problem, as [Exposition](#exposition) describes, with the facts of the source's own statement of it.
 2. **How it solves it.** The mechanism underneath, and why it is built that way.
 3. **Its own problems.** What it costs and where it breaks.
 4. **The other solutions.** What else solves the same problem, and when each is the better choice. A line on each is enough, with the lesson that teaches it where the syllabus has one.
@@ -34,6 +34,19 @@ Keep each part as short as the concept allows, and leave a part out only when th
 Supplements and explanations in the chat follow the same rules.
 
 Write the lesson note as [records.md](records.md) describes and deliver the lesson in one turn, without its exercise. At the end, ask the student to read the reading and the notes together and to come back with their questions, and end your turn.
+
+## Exposition
+
+Write lesson notes and supplements in mathematical exposition, the style of a mathematics or engineering textbook: each concept starts from a problem set up in full, and each result is derived from what has been stated. A narrative that tells what a source shows, or what happens next, leaves the student to work out what is given and what is asked; a set-up states both before the reasoning starts.
+
+- **Set up the problem before the method.** State the setting, what is given, what is unknown and the question: "Consider an experiment in which a coin is flipped n times and lands heads k times. Each flip lands heads with the same probability θ, which is unknown. The problem is to estimate θ from the flips." A sentence such as "A coin lands heads with an unknown probability" names the unknown without the experiment that defines it, so rewrite it as a set-up. In a programming topic the setting is the program and its state: "Let `v` be a `Vec<i32>` of length 3 and capacity 3. The question is what `v.push(7)` does to the buffer that holds the elements."
+- **Give each method as an answer to the question**: "Maximum likelihood estimation suggests the θ under which the observed flips are most probable." When several methods answer one problem, keep the one set-up, give each method's answer in turn and compare the answers in a table.
+- **Write definitions and derivations in running prose**, without labelled Definition, Theorem or Proof blocks. Introduce each object with "Let", "Consider", "Suppose", "Assume" or "is called", say what each symbol stands for where it first appears, and state the assumptions each result needs. Put each step of a derivation in a displayed equation, give the reason for it in the sentence that leads to it ("Since the flips are independent, …", "Taking logarithms, …", "Hence …", "To see this, …"), and leave out no step.
+- **Set up each example as a problem**: "Consider the following problem: …", then the data, then each method's result with its arithmetic shown.
+- **Open each section with its question**: "Suppose now that the flips arrive one at a time. The question is whether updating after each flip gives the same posterior as updating once after all of them."
+- **Take facts from the sources, not their narration.** A source supplies the facts, formulas, numbers, examples and the order in which its ideas build on each other. Restate them in your own sentences in this style instead of copying the source's wording. State a fact with its citation instead of telling what the source does: "D2L's example is …" becomes "For example, let …", and "MacKay calls these pseudo-counts" becomes "These counts are called pseudo-counts [1, p. 42]". Name a source in the text only in a notation note, where its symbol or term differs from the note's: "[1] calls b the bias; it is called the offset here."
+- **State the mathematics instead of quoting.** Give the equation and what it means, because those are what the student uses. Quote a source only where its wording is itself what the student studies, such as a text whose argument the lesson teaches.
+- **Fit equations to a phone screen.** Split a long displayed equation over lines with `aligned`, breaking at `=` or `+`, and move a long sum out of the running text into a displayed equation, so the student can read it on a phone without it shrinking.
 
 ## The student's questions
 

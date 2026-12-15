@@ -7,6 +7,11 @@ description: Records the enduring user-visible history of the guided-learning sk
 
 This is the single enduring changelog for `guided-learning`. Current behaviour is governed by `SKILL.md`; historical entries describe the behaviour of their version.
 
+## 3.2.0 — 2026-12-15
+
+- Lesson notes and supplements are written in mathematical exposition. Each concept starts from a problem set up in full (the setting, what is given, what is unknown and the question), each method is given as an answer to it, examples are set up as problems, and definitions and derivations are written in running prose with every step shown. The sources supply the facts, formulas, examples and order; their wording and narration aren't copied, a source is named in the text only in a notation note, and the mathematics replaces quotations.
+- A PDF of lesson notes for reading on a phone has a fixed format: 390 × 690 pt pages, Noto Serif body text that is justified and hyphenated, each note on a new page, and code, tables and equations fitted to the text width.
+
 ## 3.1.0 — 2026-12-10
 
 - Hints during an exercise follow a fixed sequence: the first request gets a reference to look up (a page number or a website), the second and third get hints that go deeper each time, and the fourth gets the answer. The teacher then asks what made the exercise difficult and takes the answer into account in the next exercise. This replaces stopping the exercise after two hints.

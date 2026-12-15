@@ -29,8 +29,9 @@ The student may change the syllabus at any step and start another course in the 
 |---|---|---|
 | [teacher.md](prompts/teacher.md) | First, in every conversation | The teacher's system prompt: its role and its aim |
 | [planning.md](references/planning.md) | Steps 2–4, step 5 before teaching, steps 8–9, and whenever the syllabus changes | Subject intake, themes, scope, syllabus, settling a lesson, feedback and difficulty, revisions, follow-up courses |
-| [teaching.md](references/teaching.md) | Steps 5, 7 and 9 | Lessons as notes on a reading, the student's questions, checks, completion |
+| [teaching.md](references/teaching.md) | Steps 5, 7 and 9, and before writing a supplement | Lessons as notes on a reading, mathematical exposition, the student's questions, checks, completion |
 | [exercises.md](references/exercises.md) | Step 6 | Exercises: sourcing, the problem statement, hints, reviewing |
 | [questions.md](references/questions.md) | Before posing check questions | The multiple-choice dialog, free-thought questions |
 | [sources.md](references/sources.md) | Before opening a resource, teaching or answering | Primary and secondary sources, the reading, deriving from them, source order, ebook tools, cross-checking, citations |
+| [pdf.md](references/pdf.md) | When the student asks for a PDF of lesson notes | The phone page format, fonts, justified text, building and checking the PDF |
 | [records.md](references/records.md) | Before writing any record, and when resuming | Subject and course folders, subject file, progress file, lesson notes, supplements, courses from earlier versions, resuming |

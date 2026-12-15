@@ -12,7 +12,7 @@ Each lesson has a reading: a passage of its primary source that the student read
 
 ## Everything comes from the sources
 
-Derive every explanation, example and exercise from the lesson's sources: explain each concept with the source's own explanation, clarification and intuition, in the order [teaching.md](teaching.md) sets, show the source's examples, and take the exercise from the sources as [exercises.md](exercises.md) describes. Don't invent an explanation, an example, an analogy or an exercise. When the lesson's sources don't cover a point, or their explanation builds on something the student doesn't know yet, look for another source that does, in the order below.
+Derive every explanation, example and exercise from the lesson's sources: explain each concept from the source's own explanation, clarification and intuition, restated in the order and the exposition [teaching.md](teaching.md) sets, show the source's examples, and take the exercise from the sources as [exercises.md](exercises.md) describes. Don't invent an explanation, an example, an analogy or an exercise. When the lesson's sources don't cover a point, or their explanation builds on something the student doesn't know yet, look for another source that does, in the order below.
 
 ## Where to look, in this order
 
