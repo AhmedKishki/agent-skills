@@ -7,6 +7,10 @@ description: Records the enduring user-visible history of the guided-learning sk
 
 This is the single enduring changelog for `guided-learning`. Current behaviour is governed by `SKILL.md`; historical entries describe the behaviour of their version.
 
+## 3.2.1 — 2026-12-15
+
+- Lesson notes and supplements never name a source or its author in the prose; a fact or a differing symbol is tied to its source by the bracket citation alone. This replaces the notation-note exception of 3.2.0.
+
 ## 3.2.0 — 2026-12-15
 
 - Lesson notes and supplements are written in mathematical exposition. Each concept starts from a problem set up in full (the setting, what is given, what is unknown and the question), each method is given as an answer to it, examples are set up as problems, and definitions and derivations are written in running prose with every step shown. The sources supply the facts, formulas, examples and order; their wording and narration aren't copied, a source is named in the text only in a notation note, and the mathematics replaces quotations.
