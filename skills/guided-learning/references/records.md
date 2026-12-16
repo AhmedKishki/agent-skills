@@ -87,6 +87,8 @@ Reading: <primary source, sections, pages>
 1. <full entry>
 ```
 
+Keep the note to at most 4,000–5,000 words outside code blocks, because a longer file is hard to reread in one sitting; what doesn't fit goes in a supplement.
+
 Write the note once, when you deliver the lesson, and never change it afterwards. Whatever you write for the lesson afterwards goes elsewhere: a longer explanation, another look at an idea or a correction becomes a supplement, and what its exercise and check left open goes in the progress file.
 
 ## Supplements
@@ -96,6 +98,7 @@ A supplement is a file of its own that belongs to a delivered lesson. It holds a
 - Name the file `lessons/<n>-<m>-<slug>.md`: `<n>` is the lesson's number, `<m>` counts that lesson's supplements from 1, and the slug names the supplement's own topic, as in `04-1-traits-and-closures.md`.
 - Open it with `# Supplement <n>-<m>: <title>`, then its content, without a meta comment such as the lesson it belongs to or what prompted it.
 - Write it like a lesson, as [teaching.md](teaching.md) describes.
+- Keep it within the word limit of a lesson note. Split a longer explanation into consecutively numbered supplements, each on its own topic and each standing alone.
 
 ## Writing
 

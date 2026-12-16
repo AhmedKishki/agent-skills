@@ -7,6 +7,12 @@ description: Records the enduring user-visible history of the guided-learning sk
 
 This is the single enduring changelog for `guided-learning`. Current behaviour is governed by `SKILL.md`; historical entries describe the behaviour of their version.
 
+## 3.3.0 — 2026-12-16
+
+- Lesson notes and supplements open each note and section with a direct statement of its mathematical content and define every object a comparison names. Questions arise from the explanation: no "The question is …" formula, no opening list of questions and no closing summary of answers. This replaces the rule of 3.2.0 that each section opens with its question.
+- A code snippet uses only the course's main libraries, defines every other name it uses within itself, with `def` and never `lambda`, and has no print lines: it ends with a bare expression whose value the output block shows.
+- A lesson note or supplement keeps to at most 4,000–5,000 words outside code blocks; a longer explanation is split into consecutively numbered supplements.
+
 ## 3.2.1 — 2026-12-15
 
 - Lesson notes and supplements never name a source or its author in the prose; a fact or a differing symbol is tied to its source by the bracket citation alone. This replaces the notation-note exception of 3.2.0.
