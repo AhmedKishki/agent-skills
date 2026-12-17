@@ -34,4 +34,4 @@ The student may change the syllabus at any step and start another course in the 
 | [questions.md](references/questions.md) | Before posing check questions | The multiple-choice dialog, free-thought questions |
 | [sources.md](references/sources.md) | Before opening a resource, teaching or answering | Primary and secondary sources, the reading, deriving from them, source order, ebook tools, cross-checking, citations |
 | [pdf.md](references/pdf.md) | When the student asks for a PDF of lesson notes | The phone page format, fonts, justified text, building and checking the PDF |
-| [records.md](references/records.md) | Before writing any record, and when resuming | Subject and course folders, subject file, progress file, lesson notes, supplements, courses from earlier versions, resuming |
+| [records.md](references/records.md) | Before writing any record, and when resuming | Subject and course folders, subject file, progress file, lesson notes, supplements, mathematics that GitHub renders, courses from earlier versions, resuming |

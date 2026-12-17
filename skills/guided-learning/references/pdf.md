@@ -15,7 +15,7 @@ When the student asks for a PDF of lesson notes, such as one to read on a phone,
 
 ## Building
 
-Convert each note to HTML with pandoc (`pandoc -f gfm+tex_math_dollars -t html5 --mathjax`), put the notes into one HTML page with the styles above and print it to PDF with headless Chromium, through Playwright's `page.pdf` with `preferCSSPageSize`, `printBackground`, `outline` and `tagged`. Before printing:
+Convert each note to HTML with pandoc and the filter [scripts/gfm-math.lua](../scripts/gfm-math.lua), which reads the math fences and `` $`…`$ `` of the notes as mathematics (`pandoc -f gfm+tex_math_dollars -t html5 --mathjax --lua-filter <skill directory>/scripts/gfm-math.lua`). Put the notes into one HTML page with the styles above and print it to PDF with headless Chromium, through Playwright's `page.pdf` with `preferCSSPageSize`, `printBackground`, `outline` and `tagged`. Before printing:
 
 1. Lay the page out at the text width, 461 CSS px, with print media emulated, so that the fitting below measures what a page holds.
 2. Wait for MathJax to finish typesetting and for the fonts to load.

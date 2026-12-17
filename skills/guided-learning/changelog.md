@@ -7,6 +7,11 @@ description: Records the enduring user-visible history of the guided-learning sk
 
 This is the single enduring changelog for `guided-learning`. Current behaviour is governed by `SKILL.md`; historical entries describe the behaviour of their version.
 
+## 3.4.0 — 2026-12-17
+
+- Lessons, exercises and supplements write their mathematics in the forms GitHub renders intact: displayed equations in ```` ```math ```` fences, inline math as `` $`…`$ ``, a display inside a list item as `` $`\displaystyle …`$ `` in a paragraph of its own, row breaks at the start of a line, and `\mathop{\mathrm{X}}` instead of `\operatorname{X}`, which GitHub refuses.
+- A PDF of lesson notes is built with the filter `scripts/gfm-math.lua`, which reads that syntax as mathematics.
+
 ## 3.3.0 — 2026-12-16
 
 - Lesson notes and supplements open each note and section with a direct statement of its mathematical content and define every object a comparison names. Questions arise from the explanation: no "The question is …" formula, no opening list of questions and no closing summary of answers. This replaces the rule of 3.2.0 that each section opens with its question.

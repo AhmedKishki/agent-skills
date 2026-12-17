@@ -104,6 +104,14 @@ A supplement is a file of its own that belongs to a delivered lesson. It holds a
 
 Save lessons, exercises and supplements in full, because the student rereads them to study and a summary would lose the explanation.
 
+Write their mathematics in the forms GitHub renders, because the student reads the records on GitHub. Its Markdown parser changes `$…$` and `$$…$$` before MathJax typesets them: it drops the backslash of `\,`, `\{` or `\|` and pairs two `*` as emphasis, which corrupts the formula or removes it.
+
+- Write a displayed equation in a fence that starts at the beginning of a line, ```` ```math ```` and ```` ``` ````, and inline math as `` $`…`$ ``. GitHub passes the content of both to MathJax unchanged.
+- GitHub renders no displayed equation inside a list item, so write one there as a paragraph of its own in the item, holding `` $`\displaystyle …`$ ``.
+- In a fence, start a line with the row break `\\` instead of ending one with it, because GitHub adds a backslash after a `\\` at the end of a line.
+- Write `\mathop{\mathrm{X}}` for `\operatorname{X}`, followed by `\nolimits` when a sub- or superscript comes next, and `\mathop{\mathrm{X}}` for `\operatorname*{X}`. GitHub refuses `\operatorname` and shows an error in place of the formula; it also refuses `\phantom`, `\hphantom`, `\vphantom`, `\colorbox`, `\fcolorbox`, `\definecolor`, `\DeclareMathOperator` and `\mathchoice`, and has no `\newcommand`.
+- In a table cell write `\vert` and `\Vert` for `|` and `\|`, because a `|` ends the cell even inside math.
+
 Keep the subject file and the progress file to the current state and the decisions in force. They are not a log of what happened: when something changes, rewrite the line that holds it, and delete a decision or an open point that no longer applies.
 
 Update each record in the same turn as the event that changes it, before the reply that reports it, so an interrupted conversation loses nothing. If a write fails, tell the student.
