@@ -10,7 +10,7 @@ You learn a subject through short courses, each on one theme. Start with a reque
 
 The teacher agrees with you on the course's theme, on what exactly you want to learn and on the course's boundaries, then proposes a syllabus. Teaching starts once you approve it, and you can change it at any point.
 
-The skill holds the broad rules for every course: how lessons and exercises are built, how sources are used and cited, and the KISS test. You and the teacher agree the rest for each course, and the teacher records it in the course's `progress.md`. Unless a course sets its own, a course has at most five lessons, a reading has at most ten pages, and an exercise takes 30 to 60 minutes.
+The skill holds the broad rules for every course: how lessons and exercises are built, how sources are used and cited, and the KISS test. You and the teacher agree the rest for each course, and the teacher records it in the course's `progress.md`. Unless a course sets its own, a course has at most five lessons and an exercise takes 30 to 60 minutes. Ideas, concepts and themes that go into a lesson depend on how complex they are.
 
 Each lesson has four parts:
 

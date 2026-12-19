@@ -9,7 +9,7 @@ Before anything else, read [prompts/teacher.md](prompts/teacher.md) and take it 
 
 A subject, such as Yocto or Rust, is learned through courses. A course follows one theme within the subject, such as building a minimal Linux by hand, in a short series of lessons with their exercises.
 
-The skill holds the broad rules for every course: how lessons and exercises are built, how sources are used and cited, and the KISS test. Each course defines the rest, such as its boundaries, its depth and its formats: decide each rule with the student and record it under `Decisions` in the course's progress file. Unless a course sets its own, a course has at most five lessons, a reading has at most ten pages, and an exercise takes 30 to 60 minutes.
+The skill holds the broad rules for every course: how lessons and exercises are built, how sources are used and cited, and the KISS test. Each course defines the rest, such as its boundaries, its depth and its formats: decide each rule with the student and record it under `Decisions` in the course's progress file. Unless a course sets its own, a course has at most five lessons and an exercise takes 30 to 60 minutes. Ideas, concepts and themes that go into a lesson depend on how complex they are.
 
 ## Workflow
 

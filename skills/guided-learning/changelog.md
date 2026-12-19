@@ -7,6 +7,10 @@ description: Records the enduring user-visible history of the guided-learning sk
 
 This is the single enduring changelog for `guided-learning`. Current behaviour is governed by `SKILL.md`; historical entries describe the behaviour of their version.
 
+## 4.1.0 — 2026-12-19
+
+- A reading has no page limit. Ideas, concepts and themes that go into a lesson depend on how complex they are. Five lessons a course and 30 to 60 minutes an exercise stay defaults that a course may change.
+
 ## 4.0.0 — 2026-12-13
 
 - The skill holds the broad rules for every course: how lessons and exercises are built, how sources are used and cited, and the KISS test, each stated as what to do. Each course defines the rest with the student, such as its boundaries, its depth and its formats, and the teacher records each rule under `Decisions`.
