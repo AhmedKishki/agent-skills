@@ -169,7 +169,7 @@
       "source": "./skills/contract",
       "homepage": "https://github.com/AhmedKishki/agent-skills/tree/main/skills/contract",
       "repository": "https://github.com/AhmedKishki/agent-skills",
-      "description": "The human leads. The agent keeps answers simple (KISS), automates agreed repetitive tasks and teaches complex tasks through hints and explanations (FISH).",
+      "description": "The agent keeps answers simple (KISS), automates agreed repetitive tasks and teaches complex tasks through hints and explanations (FISH).",
       "tags": [
         "contract",
         "collaboration",

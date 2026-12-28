@@ -91,7 +91,7 @@ To add a skill, create `skills/<name>/SKILL.md` and its supporting files, then r
 | [`auto-jobber`](skills/auto-jobber/) | Retain qualifications, review English/German CVs, research employers and prepare CVs, cover letters and research statements in the applicant's own wording. |
 | [`coding-partner`](skills/coding-partner/) | Explain code chunk by chunk and collaboratively engineer minimal, readable code under user-defined constraints. |
 | [`collaborative-coding`](skills/collaborative-coding/) | Work through a shared task list with user-approved code patches and Beginner, Standard, or Expert explanations. |
-| [`contract`](skills/contract/) | The human leads. The agent keeps answers simple (KISS), automates agreed repetitive tasks and teaches complex tasks through hints and explanations (FISH). |
+| [`contract`](skills/contract/) | The agent keeps answers simple (KISS), automates agreed repetitive tasks and teaches complex tasks through hints and explanations (FISH). |
 | [`draft-writing`](skills/draft-writing/) | Author-led, source-grounded drafting in isolated sections, using white-box synthesis, approved AI gap text and collaborative smoothing. |
 | [`guided-learning`](skills/guided-learning/) | Learn a subject with a teacher agent that works towards your autonomy, through short courses of up to five lessons, each on one theme: a syllabus planned with you, a reading and the teacher's notes on it in each lesson, problems you solve on your own, and feedback that steers the next lesson. |
 | [`humaniser`](skills/humaniser/) | Review a text against AI writing syndromes, identify and fix them, and report to the user. |

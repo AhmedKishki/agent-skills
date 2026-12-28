@@ -1,6 +1,6 @@
 {
   "name": "contract",
-  "description": "The human leads. The agent keeps answers simple (KISS), automates agreed repetitive tasks and teaches complex tasks through hints and explanations (FISH).",
+  "description": "The agent keeps answers simple (KISS), automates agreed repetitive tasks and teaches complex tasks through hints and explanations (FISH).",
   "author": {
     "name": "Ahmed Kishki"
   },
