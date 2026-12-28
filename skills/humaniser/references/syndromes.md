@@ -143,3 +143,15 @@ Correction:
 > Lesson 12's `vpdpbusd` loop steps by the constant `addq $32, %rdx`: on a 512-bit CPU it still moves 32 bytes per pass.
 
 If a passage comments on the task, such as what prompted the text, or on the writer's part in a claim, such as *(my reading)*, it is a meta comment. Drop it and state the content directly.
+
+## Slogan and catchphrase
+
+Example:
+
+> The human leads. The agent helps.
+
+Correction:
+
+> The human sets the goal and decides what to delegate. The agent automates repetitive tasks within the agreed scope.
+
+If a sentence is a slogan or a catchphrase, as *The human leads. The agent helps.* is, it is too vague: the reader cannot tell which actions it requires. Slogans and catchphrases are not allowed. Drop the sentence and state its concrete content, or drop it alone when the text already states that content.
