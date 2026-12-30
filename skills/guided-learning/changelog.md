@@ -21,6 +21,26 @@ This is the single enduring changelog for `guided-learning`. Current behaviour i
 - `references/planning.md` and `references/questions.md` are removed: planning is part of the workflow in `SKILL.md`, and the rules for check questions are part of `references/teaching.md`.
 - A course recorded by an earlier version resumes as it is recorded; the teacher agrees any change to its layout, syllabus or delivered lessons with the student.
 
+## 3.4.0 — 2026-12-17
+
+- Lessons, exercises and supplements write their mathematics in the forms GitHub renders intact: displayed equations in ```` ```math ```` fences, inline math as `` $`…`$ ``, a display inside a list item as `` $`\displaystyle …`$ `` in a paragraph of its own, row breaks at the start of a line, and `\mathop{\mathrm{X}}` instead of `\operatorname{X}`, which GitHub refuses.
+- A PDF of lesson notes is built with the filter `scripts/gfm-math.lua`, which reads that syntax as mathematics.
+
+## 3.3.0 — 2026-12-16
+
+- Lesson notes and supplements open each note and section with a direct statement of its mathematical content and define every object a comparison names. Questions arise from the explanation: no "The question is …" formula, no opening list of questions and no closing summary of answers. This replaces the rule of 3.2.0 that each section opens with its question.
+- A code snippet uses only the course's main libraries, defines every other name it uses within itself, with `def` and never `lambda`, and has no print lines: it ends with a bare expression whose value the output block shows.
+- A lesson note or supplement keeps to at most 4,000–5,000 words outside code blocks; a longer explanation is split into consecutively numbered supplements.
+
+## 3.2.1 — 2026-12-15
+
+- Lesson notes and supplements never name a source or its author in the prose; a fact or a differing symbol is tied to its source by the bracket citation alone. This replaces the notation-note exception of 3.2.0.
+
+## 3.2.0 — 2026-12-15
+
+- Lesson notes and supplements are written in mathematical exposition. Each concept starts from a problem set up in full (the setting, what is given, what is unknown and the question), each method is given as an answer to it, examples are set up as problems, and definitions and derivations are written in running prose with every step shown. The sources supply the facts, formulas, examples and order; their wording and narration aren't copied, a source is named in the text only in a notation note, and the mathematics replaces quotations.
+- A PDF of lesson notes for reading on a phone has a fixed format: 390 × 690 pt pages, Noto Serif body text that is justified and hyphenated, each note on a new page, and code, tables and equations fitted to the text width.
+
 ## 3.1.1 — 2026-12-13
 
 - Every lesson passes a KISS test before delivery: a phrase whose removal does not affect the explanation of the topic is removed. The notes join the sources' information and fill in its gaps, without commentary, meta description or filler. Supplements and explanations in the chat pass the same test.

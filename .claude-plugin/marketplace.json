@@ -164,14 +164,14 @@
       ]
     },
     {
-      "name": "ai-human-agreement",
-      "displayName": "AI-Human agreement",
-      "source": "./skills/ai-human-agreement",
-      "homepage": "https://github.com/AhmedKishki/agent-skills/tree/main/skills/ai-human-agreement",
+      "name": "contract",
+      "displayName": "Human-agent contract",
+      "source": "./skills/contract",
+      "homepage": "https://github.com/AhmedKishki/agent-skills/tree/main/skills/contract",
       "repository": "https://github.com/AhmedKishki/agent-skills",
-      "description": "The agreement establishes the AI-Human relationship as one of master (human) and servant (AI).",
+      "description": "The agent keeps answers simple (KISS), automates agreed repetitive tasks and teaches complex tasks through hints and explanations (FISH).",
       "tags": [
-        "agreement",
+        "contract",
         "collaboration",
         "learning"
       ]
