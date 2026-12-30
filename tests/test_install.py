@@ -24,7 +24,7 @@ class InstallTests(unittest.TestCase):
         self.home.mkdir()
         self.bin = self.root / "bin"
         self.bin.mkdir()
-        for name in ("bash", "readlink", "dirname", "mkdir", "basename", "ln",
+        for name in ("sh", "bash", "readlink", "dirname", "mkdir", "basename", "ln",
                      "mktemp", "date", "mv", "rm"):
             (self.bin / name).symlink_to(shutil.which(name))
         self.env = {**os.environ, "HOME": str(self.home), "PATH": str(self.bin),
@@ -237,6 +237,25 @@ class InstallTests(unittest.TestCase):
                 for previous in ("existing", "missing")[:max(0, iteration - 1)]:
                     self.assertTrue(any(p.is_symlink() and os.readlink(p) == str(self.root / previous)
                                         for p in backups))
+
+    def test_links_of_a_moved_checkout_are_replaced_without_backup(self):
+        self.create_homes()
+        self.install()
+        moved = self.root / "moved"
+        self.repo.rename(moved)
+        self.repo = moved
+        self.install()
+        self.assert_links()
+        self.assertFalse(any(self.home.glob(".*/skill-backups/*")))
+        self.assertEqual(os.readlink(self.home / ".local/bin/agent-skills"),
+                         str(moved / "bin/agent-skills"))
+
+    def test_foreign_command_is_left_alone(self):
+        command = self.home / ".local/bin/agent-skills"
+        command.parent.mkdir(parents=True)
+        command.write_text("another program")
+        self.assertIn("left alone", self.install())
+        self.assertEqual(command.read_text(), "another program")
 
     def test_stale_cleanup_preserves_unrelated_entries(self):
         self.create_homes()

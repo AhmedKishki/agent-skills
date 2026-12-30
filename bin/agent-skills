@@ -1,4 +1,4 @@
-#!/usr/bin/env bash
+#!/bin/sh
 #
 # agent-skills: one checkout of this collection per machine, linked to where
 # the agents and the projects look for it.
@@ -19,13 +19,19 @@
 # branches have diverged, or the merge would overwrite local changes, it
 # changes nothing and shows how to resolve it with git. Local changes are
 # never committed or pushed; it lists them.
+#
+# Plain sh with "local", so it runs on dash, BusyBox and bash alike. install
+# needs no Git; update and link work with Git 2.17 or later.
 
-set -euo pipefail
+set -eu
+unset CDPATH # would send cd to another folder and print its path
 
-repo=$(cd "$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")/.." && pwd)
+repo=$(cd "$(dirname "$(readlink -f "$0")")/.." && pwd)
 
 # Back up collisions under each agent's own directory. Only exact links created
 # by this checkout are owned here; never clean up unrelated skills or links.
+# A broken link to .../skills/<name> is left from a checkout that was moved or
+# deleted, so it is replaced without a backup.
 # The skills directory defaults to the agent home's skills/.
 linkAgentSkills() {
 	local agentHome="$1" agentName="$2" skillsDir="${3:-$1/skills}"
@@ -44,6 +50,11 @@ linkAgentSkills() {
 		[ -f "$skill/SKILL.md" ] || continue
 		count=$((count + 1))
 		[ "$(readlink "$target" 2>/dev/null)" = "$skill" ] && continue
+		if [ ! -e "$target" ] && [ -L "$target" ]; then
+			case $(readlink "$target") in
+			*/skills/"$name") rm "$target" ;;
+			esac
+		fi
 		if [ -e "$target" ] || [ -L "$target" ]; then
 			if [ -z "$backupDir" ]; then
 				mkdir -p "$agentHome/skill-backups"
@@ -79,8 +90,14 @@ linkSkills() {
 }
 
 install() {
+	local command="$HOME/.local/bin/agent-skills"
+
 	mkdir -p "$HOME/.local/bin"
-	ln -sfn "$repo/bin/agent-skills" "$HOME/.local/bin/agent-skills"
+	if [ -e "$command" ] && [ ! -L "$command" ]; then
+		echo "$command exists and is not a link, so it was left alone; run $repo/bin/agent-skills instead."
+	else
+		ln -sfn "$repo/bin/agent-skills" "$command"
+	fi
 	linkSkills
 
 	case :$PATH: in
@@ -104,7 +121,7 @@ resolveWithGit() {
 # Refresh only this collection's already registered catalog. Let Claude use
 # its registered source/ref; never register, install, or enable plugins here.
 refreshMarketplace() {
-	local registered remedy="claude plugin marketplace update ahmedkishki-skills"
+	local list registered remedy="claude plugin marketplace update ahmedkishki-skills"
 
 	if [ ! -d "$HOME/.claude" ]; then
 		echo "Claude marketplace: optional refresh skipped; $HOME/.claude is not an existing directory."
@@ -118,7 +135,8 @@ refreshMarketplace() {
 		echo "Python 3 not found on PATH; optional marketplace refresh skipped (local skill links are unaffected). Run '$remedy' manually."
 		return 0
 	fi
-	if ! registered=$(claude plugin marketplace list --json | python3 -c '
+	if ! list=$(claude plugin marketplace list --json) ||
+		! registered=$(printf '%s\n' "$list" | python3 -c '
 import json, sys
 items = json.load(sys.stdin)
 if not isinstance(items, list) or not all(
@@ -143,8 +161,20 @@ print("yes" if any(item["name"] == "ahmedkishki-skills" for item in items) else 
 update() {
 	local upstream behind ahead
 
+	if ! command -v git >/dev/null 2>&1; then
+		echo "agent-skills update needs git. Nothing was changed." >&2
+		exit 1
+	fi
+	# Without its own .git, Git would act on a repository around the folder.
+	if [ ! -e "$repo/.git" ]; then
+		echo "$repo is not a Git checkout, so it cannot be updated. Clone the repository instead of copying it." >&2
+		exit 1
+	fi
 	git -C "$repo" fetch --quiet origin
-	upstream=$(git -C "$repo" rev-parse --abbrev-ref '@{upstream}')
+	if ! upstream=$(git -C "$repo" rev-parse --abbrev-ref '@{upstream}' 2>/dev/null); then
+		echo "The current branch follows no remote branch, so there is nothing to update from. Run 'git switch main' in $repo." >&2
+		exit 1
+	fi
 	behind=$(git -C "$repo" rev-list --count "HEAD..$upstream")
 	ahead=$(git -C "$repo" rev-list --count "$upstream..HEAD")
 	if [ "$behind" -gt 0 ] && [ "$ahead" -gt 0 ]; then
@@ -186,7 +216,11 @@ linkProject() {
 		echo "linked $link"
 	fi
 
-	if exclude=$(git -C "$dir" rev-parse --path-format=absolute --git-path info/exclude 2>/dev/null); then
+	if exclude=$(git -C "$dir" rev-parse --git-path info/exclude 2>/dev/null); then
+		case $exclude in
+		/*) ;;
+		*) exclude="$dir/$exclude" ;; # Git prints it relative to $dir
+		esac
 		prefix=$(git -C "$dir" rev-parse --show-prefix)
 		if ! grep -qxF "/${prefix}agent-skills" "$exclude" 2>/dev/null; then
 			mkdir -p "$(dirname "$exclude")"

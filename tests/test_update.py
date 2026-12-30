@@ -19,6 +19,7 @@ class UpdateTests(unittest.TestCase):
         self.root = Path(self.temp.name)
         self.repo = self.root / "repo"
         (self.repo / "bin").mkdir(parents=True)
+        (self.repo / ".git").mkdir()
         shutil.copy2(ROOT / "bin/agent-skills", self.repo / "bin/agent-skills")
         skill = self.repo / "skills/example"
         skill.mkdir(parents=True)
@@ -30,7 +31,7 @@ class UpdateTests(unittest.TestCase):
         self.bin = self.root / "bin"
         self.bin.mkdir()
         # A closed PATH makes absent-tool tests independent of the host.
-        for name in ("bash", "readlink", "dirname", "mkdir", "basename", "ln", "python3",
+        for name in ("sh", "bash", "readlink", "dirname", "mkdir", "basename", "ln", "python3",
                      "mktemp", "date", "mv", "rm", "cat"):
             (self.bin / name).symlink_to(shutil.which(name))
         self.calls = self.root / "calls"
