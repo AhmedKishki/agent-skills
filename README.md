@@ -31,4 +31,3 @@ Keep the folder, because the agents link to it. `agent-skills update` pulls new 
 | [`read-along-guide`](skills/read-along-guide/) | Make a companion to a book, chapter by chapter, with checked quotations, diagrams and definitions. |
 | [`scheduled-learning`](skills/scheduled-learning/) | Study a long source section by section over several sessions, with progress kept in a file. |
 | [`white-box-synthesis`](skills/white-box-synthesis/) | Answer a question only from the sources you supply, in their wording, with every gap marked. |
-| [`write-like-me`](skills/write-like-me/) | Write, rewrite or check prose in your own voice. |

@@ -86,19 +86,6 @@
       ]
     },
     {
-      "name": "write-like-me",
-      "displayName": "Write Like Me",
-      "source": "./skills/write-like-me",
-      "homepage": "https://github.com/AhmedKishki/agent-skills/tree/main/skills/write-like-me",
-      "repository": "https://github.com/AhmedKishki/agent-skills",
-      "description": "Write, rewrite, and audit prose using an evidence-backed personal writing pattern while preserving meaning.",
-      "tags": [
-        "writing",
-        "voice",
-        "editing"
-      ]
-    },
-    {
       "name": "markdown-refactor",
       "displayName": "Markdown Refactor",
       "source": "./skills/markdown-refactor",
