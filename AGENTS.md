@@ -8,7 +8,7 @@ Apply these rules when creating, editing, maintaining, or releasing skills in `a
 - A skill never refers to another skill.
 - Use `SKILL.md` for the operational workflow and routing to supporting files.
 - Use `references/*.md` for detailed instructions needed during that workflow.
-- Use the skill's `README.md` for a brief user-facing introduction and usage.
+- Keep every `README.md` extremely minimal: what the skill does in one sentence, its install line, and only what a user needs and finds nowhere else, such as a requirement or a credit.
 - Keep general creation, maintenance, editing, and release rules in this root `AGENTS.md`; do not embed them in a skill's operational instructions.
 - Keep the root `README.md` to using the collection: install, link, update, changing a skill and the list of skills. Keep it consistent with `bin/agent-skills`.
 - Give each instruction one canonical owner; avoid copying rules between files.

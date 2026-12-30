@@ -1,7 +1,5 @@
 # Markdown refactor
 
-Install it in Claude Code 2.1.275 or later with `/plugin install markdown-refactor --marketplace AhmedKishki/agent-skills`; for other agents, see the [collection README](../../README.md#install).
+Make the Markdown files that agents read hold what their job needs and nothing else.
 
-Entry point: [SKILL.md](SKILL.md).
-
-Includes [navigation requirements for long Markdown files](references/best-practice.md#sections).
+Install in Claude Code with `/plugin install markdown-refactor --marketplace AhmedKishki/agent-skills`, or [install all skills](../../README.md).

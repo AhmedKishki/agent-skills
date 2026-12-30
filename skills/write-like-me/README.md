@@ -1,9 +1,7 @@
-# Write Like Me
+# Write like me
 
-Install it in Claude Code 2.1.275 or later with `/plugin install write-like-me --marketplace AhmedKishki/agent-skills`; for other agents, see the [collection README](../../README.md#install).
+Write, rewrite or check prose in your own voice.
 
-Entry point: [SKILL.md](SKILL.md).
+Install in Claude Code with `/plugin install write-like-me --marketplace AhmedKishki/agent-skills`, or [install all skills](../../README.md).
 
-## Upstream
-
-This skill is a derivative of [HopLittleBunny/write-like-me](https://github.com/HopLittleBunny/write-like-me), distributed under the MIT license retained in [LICENSE](LICENSE).
+Derived from [HopLittleBunny/write-like-me](https://github.com/HopLittleBunny/write-like-me) under the [MIT licence](LICENSE).
