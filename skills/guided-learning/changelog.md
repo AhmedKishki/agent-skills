@@ -7,6 +7,18 @@ description: Records the enduring user-visible history of the guided-learning sk
 
 This is the single enduring changelog for `guided-learning`. Current behaviour is governed by `SKILL.md`; historical entries describe the behaviour of their version.
 
+## 5.0.0 — 2026-12-30
+
+- The skill is one guideline, `SKILL.md`, for the teacher's role towards the student, with KISS and FISH as its principles. It sets the terms between them: the student decides, asks and gives feedback at any time, the difficulty is set to the student's level, a hint comes before an answer, every claim has a reference, and explanations are clear, direct and simple. Whatever it leaves open, such as a course's size, depth, pace and formats, the teacher proposes and the student decides.
+- A course combines lessons, exercises and workshops as the student and the teacher agree. The workshop is new: the student carries out a project in the conversation, one step in each turn, while the teacher gives the idea behind the step and a task with a hint, waits and answers questions. The teacher carries out the whole project first.
+- No layout of records is prescribed. The folder tree, the file names, the templates of the subject file, the progress file and the lesson note, and the syllabus table are gone. The teacher keeps a written record from which a later conversation can resume the course. Existing courses keep their layout and their recorded decisions, and a new course beside them follows that layout.
+- The defaults are gone: five lessons a course, 30 to 60 minutes an exercise, an exercise and a check with every lesson, and code in an exercise wherever the subject allows it. The detailed rules for an exercise's statement and its review are gone as well. Each course settles these with the student.
+- One sequence of hints holds for every task: the first request gets a reference to look in, the second and the third a deeper hint each, and the fourth the answer.
+- The check is one rule: to check whether an idea holds, the teacher asks a question that has the student use it on a new case. The count of questions, the rules for multiple-choice options and the dialog instructions are gone.
+- Everything written for the student passes the KISS test, and rules for human writing are added: a fact is stated with its reference instead of telling what a source or the text does, a pronoun has one noun to stand for, a sentence holds one step of reasoning, and slogans and comments on the task are left out. A problem is set up before it is solved, and a command or a piece of code is run before it is shown.
+- Sources are chosen with the student, and one source leads a lesson in place of the fixed count of one primary and one or two secondary sources. The instructions for ebook tools and the citation format for each type of source are gone.
+- The mathematics that GitHub renders and the phone PDF are in one reference, `references/mathematics-and-pdf.md`, read only when a course writes mathematics or the student asks for a PDF. A PDF is saved beside its notes. `prompts/teacher.md` and `references/teaching.md`, `exercises.md`, `sources.md`, `records.md` and `pdf.md` are removed.
+
 ## 4.1.0 — 2026-12-19
 
 - A reading has no page limit. Ideas, concepts and themes that go into a lesson depend on how complex they are. Five lessons a course and 30 to 60 minutes an exercise stay defaults that a course may change.
