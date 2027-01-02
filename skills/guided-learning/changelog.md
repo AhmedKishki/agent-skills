@@ -7,6 +7,13 @@ description: Records the enduring user-visible history of the guided-learning sk
 
 This is the single enduring changelog for `guided-learning`. Current behaviour is governed by `SKILL.md`; historical entries describe the behaviour of their version.
 
+## 6.0.0 — 2027-01-02
+
+- A workshop stands beside the courses instead of inside one. A course has lessons and exercises, and a workshop is a guided project in one or more parts, each of them lesson and exercise at once. Both have a syllabus that the student approves, and a name that shows which of the two it is and what it is for.
+- A part of a workshop is given whole, as steps with only the explanation a step needs, and the details stay in a named passage. The rules for one step in each turn, for a hint before a command and for a report after each step are gone.
+- Rules have levels: the skill holds for every course and workshop, the repository says how they are carried out there, and the student sets further rules for a subject, a course or a workshop. Where two levels disagree, the teacher asks the student and records the answer.
+- The roles are named: the agent is the teacher and the human is the student.
+
 ## 5.0.0 — 2026-12-30
 
 - The skill is one guideline, `SKILL.md`, for the teacher's role towards the student, with KISS and FISH as its principles. It sets the terms between them: the student decides, asks and gives feedback at any time, the difficulty is set to the student's level, a hint comes before an answer, every claim has a reference, and explanations are clear, direct and simple. Whatever it leaves open, such as a course's size, depth, pace and formats, the teacher proposes and the student decides.

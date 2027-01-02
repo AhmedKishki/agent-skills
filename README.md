@@ -25,7 +25,7 @@ Keep the folder, because the agents link to it. `agent-skills update` pulls new 
 | [`collaborative-coding`](skills/collaborative-coding/) | Work through a shared task list and approve each small code patch before it is applied. |
 | [`contract`](skills/contract/) | The contract keeps the agent's answers simple (KISS) and has it teach instead of taking over (FISH). |
 | [`draft-writing`](skills/draft-writing/) | Develop an article from your sources, one section at a time, in your own direction and wording. |
-| [`guided-learning`](skills/guided-learning/) | Learn a subject with a teacher who works from sources you choose together, through lessons, exercises and workshops. |
+| [`guided-learning`](skills/guided-learning/) | Learn a subject with a teacher who works from sources you choose together, through courses of lessons and exercises, and through workshops, which are guided projects. |
 | [`humaniser`](skills/humaniser/) | Find and fix the marks of AI writing in a text. |
 | [`markdown-refactor`](skills/markdown-refactor/) | Make the Markdown files that agents read hold what their job needs and nothing else. |
 | [`read-along-guide`](skills/read-along-guide/) | Make a companion to a book, chapter by chapter, with checked quotations, diagrams and definitions. |

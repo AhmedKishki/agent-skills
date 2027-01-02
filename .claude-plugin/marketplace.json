@@ -104,7 +104,7 @@
       "source": "./skills/guided-learning",
       "homepage": "https://github.com/AhmedKishki/agent-skills/tree/main/skills/guided-learning",
       "repository": "https://github.com/AhmedKishki/agent-skills",
-      "description": "Learn a subject with a teacher agent that works towards your autonomy: it keeps explanations simple (KISS) and gives hints before answers (FISH), teaches from sources chosen with you with a reference for every claim, and combines lessons, exercises you solve on your own and workshops where you carry out a project while the teacher guides you.",
+      "description": "Learn a subject with a teacher agent that works towards your autonomy: it keeps explanations simple (KISS) and gives hints before answers (FISH), teaches from sources chosen with you with a reference for every claim, and offers courses with lessons and exercises, and workshops where you carry out a project while the teacher guides you.",
       "tags": [
         "learning",
         "teaching",
