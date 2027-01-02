@@ -7,6 +7,10 @@ description: Records the enduring user-visible history of the guided-learning sk
 
 This is the single enduring changelog for `guided-learning`. Current behaviour is governed by `SKILL.md`; historical entries describe the behaviour of their version.
 
+## 6.0.1 — 2027-01-02
+
+- The records keep courses and workshops apart, and a name says what the course or workshop is for. The name no longer has to show which of the two it is.
+
 ## 6.0.0 — 2027-01-02
 
 - A workshop stands beside the courses instead of inside one. A course has lessons and exercises, and a workshop is a guided project in one or more parts, each of them lesson and exercise at once. Both have a syllabus that the student approves, and a name that shows which of the two it is and what it is for.

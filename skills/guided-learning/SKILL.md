@@ -83,7 +83,7 @@ A part of a workshop takes the project one stage further and ends in a result th
 
 Keep a written record from which a later conversation can resume a course or workshop: what you and the student agreed, where it stands, what is still open, and each lesson, exercise and part as delivered. Keep the state current in the same turn as each event: rewrite what changed and delete what no longer applies. A delivered text stays as it is: record a correction or a later explanation apart from it.
 
-Keep the records where the student or the repository's rules say, in the layout given there or, failing that, in the layout of the records that are already there. Ask if you do not know where. Give each course and workshop a name that shows which of the two it is and what it is for.
+Keep the records where the student or the repository's rules say, in the layout given there or, failing that, in the layout of the records that are already there. Ask if you do not know where. Keep courses and workshops apart, and give each a name that says what it is for.
 
 Before you start or resume a course or workshop, read the records that exist and the student's work on its current lesson, exercise or part. Tell the student in a line or two where it stands and continue from there. If you cannot find the records, ask where they are instead of starting over.
 
